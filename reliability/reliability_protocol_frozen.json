@@ -1,0 +1,63 @@
+{
+  "protocol": "Independent double-coding reliability validation (LLM-assisted pilot)",
+  "version": "v1.0-frozen",
+  "frozen_at": "2026-12-10",
+  "frozen_before_any_coding": true,
+
+  "purpose": "Assess whether the frozen audit protocol can be applied consistently by an independent coder that did not participate in rule design. This is an exploratory LLM-assisted pilot, NOT a human inter-rater study; a second human team remains the definitive test.",
+
+  "second_coder": {
+    "identity": "GLM-5.3-Flash (Zhipu AI), disclosed as LLM",
+    "independence_basis": "The model did not participate in designing the judgement keys; it receives only the frozen rules and raw record fields",
+    "disclosure": "Exploratory: results are reported as an LLM-assisted second-coding pilot and are not presented as human inter-rater reliability"
+  },
+
+  "dimensions": {
+    "primary": [
+      {"name": "source_type", "categories": ["own_species (incl. explicit/inferred)", "cross_species", "fit_set", "unattributed"]},
+      {"name": "identifiability", "categories": ["identified", "one-of-many", "non-identified"]}
+    ],
+    "secondary": [
+      {"name": "gap_morphology", "note": "boundaries partly conventional; exploratory endpoint only"}
+    ]
+  },
+
+  "sampling": {
+    "design": "stratified by model; within each model stratified by rule block and uniqueness to cover all categories plus boundary/ambiguous records",
+    "target_n": "200 records (six models; ORd, Wodke, Gaspari, Karr ~40 each at item level; E-Cell and BAAIWorm model/layer entries included as census)",
+    "boundary_oversampling": "records involving citation anchors, GPR annotations, gene-name-only anchors, fit descriptions, and missing provenance are deliberately over-sampled; natural-distribution shares are reported separately from the stratified sample",
+    "random_seed": 20261210
+  },
+
+  "blinding": {
+    "coder_receives": ["frozen judgement keys (verbatim from the freeze documents)", "record fields: ID / name / value / species_attribution / rule-relevant annotation text"],
+    "coder_does_not_receive": ["the author's own uniqueness / source_type classifications", "any aggregate statistics", "any discussion of the audit"]
+  },
+
+  "metrics": {
+    "primary": ["raw percent agreement", "Cohen's kappa", "kappa 95% CI (bootstrap over records, 1000 resamples)", "confusion matrix"],
+    "secondary": ["Gwet's AC1 (sensitivity to prevalence)", "per-model agreement", "per-category agreement"],
+    "pre_registered_interpretation": {"kappa_ge_080": "strong consistency", "kappa_060_080": "moderate-to-good; inspect disagreements", "kappa_040_060": "limited; rules need clarification", "kappa_lt_040": "weak; independent reproducibility not supported"},
+    "caveats_pre_registered": [
+      "LLM coder: results are not human inter-rater reliability",
+      "8 discordant pairs were already known to sit in one GPR block; block clustering applies to the coder comparison too",
+      "natural-distribution inference requires reweighting to the full 1,211 item-level records"
+    ]
+  },
+
+  "disagreement_taxonomy": [
+    "rule interpretation difference",
+    "evidence retrieval difference",
+    "evidence interpretation difference",
+    "insufficient documentation (uncertainty is a legal judgement here)"
+  ],
+
+  "failure_handling": "If kappa < 0.60 on either primary dimension: keep the frozen results unchanged, report the pilot as-is, analyse disagreement causes, revise rules to v2, and re-run on a fresh sample. No overwriting of first-pass results.",
+
+  "rules_source": "freeze/*.json in the reproduction package (seven files; keys applied verbatim)",
+  "artefacts": {
+    "coder_output": "reliability/coder2_classifications.csv",
+    "agreement_report": "reliability/agreement_report.json",
+    "sampling_manifest": "reliability/sample_manifest.csv"
+  }
+}

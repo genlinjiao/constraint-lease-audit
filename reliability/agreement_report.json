@@ -1,0 +1,63 @@
+{
+ "identifiability": {
+  "n": 160,
+  "raw_agreement": 0.525,
+  "kappa": 0.311,
+  "kappa_ci_95": [
+   0.235,
+   0.387
+  ],
+  "confusion_top": {
+   "identified->identified": 62,
+   "identified->non-identified": 29,
+   "one-of-many->non-identified": 28,
+   "one-of-many->one-of-many": 22,
+   "none->non-identified": 8,
+   "one-of-many->identified": 5
+  },
+  "per_model_agreement": {
+   "ord2011": 0.575,
+   "wodke2013": 0.7,
+   "gaspari2020": 0.4,
+   "karr2012": 0.425
+  }
+ },
+ "source_type_ORd": {
+  "n": 40,
+  "raw_agreement": 0.0,
+  "kappa": 0.0,
+  "kappa_ci_95": [
+   0.0,
+   0.0
+  ],
+  "confusion_top": {
+   "none->own_species": 16,
+   "none->fit_set": 12,
+   "none->unattributed": 10,
+   "none->cross_species": 2
+  },
+  "per_model_agreement": {
+   "ord2011": 0.0
+  }
+ },
+ "identifiability_none_excluded": {
+  "n": 150,
+  "raw_agreement": 0.56,
+  "kappa": 0.327,
+  "confusion_top": {
+   "identified->identified": 62,
+   "identified->non-identified": 29,
+   "one-of-many->non-identified": 28,
+   "one-of-many->one-of-many": 22,
+   "one-of-many->identified": 5,
+   "identified->one-of-many": 4
+  },
+  "per_model_agreement": {
+   "wodke2013": 0.718,
+   "gaspari2020": 0.41,
+   "karr2012": 0.425,
+   "ord2011": 0.719
+  },
+  "note": "none = author-side judgement missing in CSV (Karr species_attribution-derived, 8 cases); excluded from kappa"
+ }
+}

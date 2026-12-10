@@ -1,0 +1,642 @@
+{
+ "ORD-P0113": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "WOD-R137": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "WOD-R263": {
+  "source_type": "cross_species",
+  "identifiability": "one-of-many"
+ },
+ "GAS-R018": {
+  "source_type": "cross_species",
+  "identifiability": "one-of-many"
+ },
+ "WOD-R177": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "GAS-R466": {
+  "source_type": "cross_species",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0068": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0155": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "ORD-P0214": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0203": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0237": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0037": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "GAS-R326": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0058": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0108": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0117": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "WOD-R193": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "GAS-R209": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "WOD-R063": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "WOD-R048": {
+  "source_type": "cross_species",
+  "identifiability": "one-of-many"
+ },
+ "Parameter_0044": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "WOD-R172": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "WOD-R291": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0137": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0121": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "WOD-R020": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "GAS-R416": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "WOD-R266": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "WOD-R100": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0142": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "GAS-R055": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0105": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "WOD-R024": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "WOD-R156": {
+  "source_type": "own_species",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0120": {
+  "source_type": "unattributed",
+  "identifiability": "identified"
+ },
+ "GAS-R187": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0078": {
+  "source_type": "unattributed",
+  "identifiability": "identified"
+ },
+ "GAS-R019": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0084": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "WOD-R096": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "GAS-R483": {
+  "source_type": "own_species",
+  "identifiability": "non-identified"
+ },
+ "GAS-R244": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "WOD-R132": {
+  "source_type": "own_species",
+  "identifiability": "one-of-many"
+ },
+ "Parameter_0104": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0117": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0050": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0006": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0166": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "GAS-R250": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "WOD-R277": {
+  "source_type": "own_species",
+  "identifiability": "one-of-many"
+ },
+ "GAS-R443": {
+  "source_type": "own_species",
+  "identifiability": "non-identified"
+ },
+ "GAS-R211": {
+  "source_type": "cross_species",
+  "identifiability": "one-of-many"
+ },
+ "WOD-R012": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0118": {
+  "source_type": "unattributed",
+  "identifiability": "identified"
+ },
+ "Parameter_0064": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "WOD-R115": {
+  "source_type": "own_species",
+  "identifiability": "non-identified"
+ },
+ "WOD-R118": {
+  "source_type": "own_species",
+  "identifiability": "non-identified"
+ },
+ "GAS-R459": {
+  "source_type": "own_species",
+  "identifiability": "one-of-many"
+ },
+ "Parameter_0091": {
+  "source_type": "unattributed",
+  "identifiability": "identified"
+ },
+ "Parameter_0146": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "ORD-P0083": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0082": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "GAS-R266": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "GAS-R316": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "GAS-R073": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0139": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0019": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0165": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "WOD-R294": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0132": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0088": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0135": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "GAS-R253": {
+  "source_type": "own_species",
+  "identifiability": "non-identified"
+ },
+ "WOD-R280": {
+  "source_type": "own_species",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0125": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0015": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0023": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0009": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "GAS-R038": {
+  "source_type": "own_species",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0034": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0048": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "GAS-R003": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0098": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "GAS-R345": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0077": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0103": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0103": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "GAS-R287": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0038": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0002": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "GAS-R343": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "GAS-R189": {
+  "source_type": "cross_species",
+  "identifiability": "non-identified"
+ },
+ "GAS-R285": {
+  "source_type": "cross_species",
+  "identifiability": "one-of-many"
+ },
+ "GAS-R110": {
+  "source_type": "cross_species",
+  "identifiability": "one-of-many"
+ },
+ "ORD-P0005": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0207": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0027": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0099": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0083": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0110": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "GAS-R025": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "WOD-R028": {
+  "source_type": "cross_species",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0094": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "WOD-R053": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "GAS-R311": {
+  "source_type": "cross_species",
+  "identifiability": "non-identified"
+ },
+ "GAS-R043": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "GAS-R467": {
+  "source_type": "cross_species",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0018": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "WOD-R181": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "WOD-R154": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "GAS-R252": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "GAS-R101": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "WOD-R257": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0003": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0042": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "WOD-R246": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0169": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "GAS-R121": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "WOD-R278": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0074": {
+  "source_type": "unattributed",
+  "identifiability": "identified"
+ },
+ "Parameter_0036": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0107": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "WOD-R069": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0186": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0112": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0101": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "ORD-P0191": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "WOD-R052": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "GAS-R223": {
+  "source_type": "cross_species",
+  "identifiability": "one-of-many"
+ },
+ "GAS-R029": {
+  "source_type": "cross_species",
+  "identifiability": "one-of-many"
+ },
+ "GAS-R115": {
+  "source_type": "cross_species",
+  "identifiability": "one-of-many"
+ },
+ "WOD-R033": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "WOD-R045": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "WOD-R228": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0002": {
+  "source_type": "unattributed",
+  "identifiability": "one-of-many"
+ },
+ "Parameter_0119": {
+  "source_type": "unattributed",
+  "identifiability": "one-of-many"
+ },
+ "ORD-P0046": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0156": {
+  "source_type": "fit_set",
+  "identifiability": "identified"
+ },
+ "WOD-R032": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "WOD-R107": {
+  "source_type": "own_species",
+  "identifiability": "non-identified"
+ },
+ "WOD-R270": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0157": {
+  "source_type": "cross_species",
+  "identifiability": "identified"
+ },
+ "WOD-R254": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "GAS-R082": {
+  "source_type": "own_species",
+  "identifiability": "one-of-many"
+ },
+ "Parameter_0105": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "WOD-R037": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0120": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0140": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "Parameter_0151": {
+  "source_type": "fit_set",
+  "identifiability": "non-identified"
+ },
+ "WOD-R225": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "WOD-R201": {
+  "source_type": "cross_species",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0135": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "GAS-R307": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "ORD-P0226": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "GAS-R379": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ },
+ "Parameter_0049": {
+  "source_type": "unattributed",
+  "identifiability": "one-of-many"
+ },
+ "ORD-P0004": {
+  "source_type": "unattributed",
+  "identifiability": "identified"
+ },
+ "ORD-P0141": {
+  "source_type": "own_species",
+  "identifiability": "identified"
+ },
+ "ORD-P0110": {
+  "source_type": "fit_set",
+  "identifiability": "one-of-many"
+ },
+ "GAS-R392": {
+  "source_type": "unattributed",
+  "identifiability": "non-identified"
+ }
+}

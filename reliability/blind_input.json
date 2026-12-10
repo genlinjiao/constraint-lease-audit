@@ -1,0 +1,1851 @@
+{
+ "records": [
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0113",
+   "fields": {
+    "Name": "var.cmdnbar",
+    "Value": "1.3*0.050",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "unattributed",
+    "comments": "Max. [Ca] buffered in CMDN (mM)",
+    "ID": "ORD-P0113"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R137",
+   "fields": {
+    "ReactionID": "IR04690_meta",
+    "Name": "CTP:pyruvate O2-phosphotransferase (R)",
+    "GeneAssociation": "MPN303",
+    "KEGG": "R00572",
+    "ID": "WOD-R137"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R263",
+   "fields": {
+    "ReactionID": "IR01159_meta",
+    "Name": "dUMP + H2O &gt;=&lt; Deoxyuridine + Orthophosphate",
+    "GeneAssociation": "",
+    "KEGG": "R07297",
+    "ID": "WOD-R263"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R018",
+   "fields": {
+    "ReactionID": "R_ADEt2",
+    "Name": "Adenine transport in via proton symport",
+    "ID": "GAS-R018"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R177",
+   "fields": {
+    "ReactionID": "IR09891_meta",
+    "Name": "Alanyl-tRNA synthetase",
+    "GeneAssociation": "MPN418",
+    "KEGG": "R03038",
+    "ID": "WOD-R177"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R466",
+   "fields": {
+    "ReactionID": "R_EX_clpn183_e",
+    "Name": "",
+    "ID": "GAS-R466"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0068",
+   "fields": {
+    "Name": "foldChangeSlopes",
+    "Value": "1.1",
+    "Units": "dimensionless",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Topoisomerase IV gene expression fold change change per unit superhelical density, σ. Determined by fitting a piece-wise linear function (linear between foldChangeLowerSigmaLimit=-0.08 and foldChangeU",
+    "ID": "Parameter_0068"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0155",
+   "fields": {
+    "Name": "cellInitialMassVariation",
+    "Value": "0.05",
+    "Units": "dimensionless",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "Ratio of the standard deviation to the mean initial cell mass. Set according to ratio of the final mass of simulated cells.",
+    "ID": "Parameter_0155"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0214",
+   "fields": {
+    "Name": "ncxss.h9",
+    "Value": "1.0/ncxss.h7",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0214"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0203",
+   "fields": {
+    "Name": "ncxi.x2",
+    "Value": "ncxi.k1*ncxi.k7*(ncxi.k4+ncxi.k5)+ncxi.k",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0203"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0237",
+   "fields": {
+    "Name": "inak.E2",
+    "Value": "inak.x2/(inak.x1+inak.x2+inak.x3+inak.x4",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "",
+    "ID": "ORD-P0237"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0037",
+   "fields": {
+    "Name": "cytokinesisDuration",
+    "Value": "3869",
+    "Units": "s",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "Duration of the cytokinesis phase of the cell cycle. Estimated using the cytokinesis medium test.",
+    "ID": "Parameter_0037"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R326",
+   "fields": {
+    "ReactionID": "R_pfk_ITP",
+    "Name": "",
+    "ID": "GAS-R326"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0058",
+   "fields": {
+    "Name": "inak.kp1",
+    "Value": "949.5",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "(Hz)",
+    "ID": "ORD-P0058"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0108",
+   "fields": {
+    "Name": "translocaseSpecificRate",
+    "Value": "2710000000000",
+    "Units": "aa/s",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "ecoli-explicit(注释明示E.coli)",
+    "comments": "Protein translocase kinetic rate – number of amino acids translocated through the cell membrane per translocase per time. Tomkiewicz et al. observed a kinetic rate of 270 pmol aa/min for the E. coli S",
+    "ID": "Parameter_0108"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0117",
+   "fields": {
+    "Name": "k_Regen",
+    "Value": "125",
+    "Units": "1/h",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Atlas, Nikolaev, Browning, and Shuler reported kregen = 8.33 × 10-3 1/h [PUB_0447 xml file]. This rate consistent is inconsistent with regeneration of DnaA-ADP on the time scale of replication and cyt",
+    "ID": "Parameter_0117"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R193",
+   "fields": {
+    "ReactionID": "IR09961_meta",
+    "Name": "GroEL catalyzed protein folding (Mpn)",
+    "GeneAssociation": "MPN573 and MPN574",
+    "KEGG": "",
+    "ID": "WOD-R193"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R209",
+   "fields": {
+    "ReactionID": "R_NADK",
+    "Name": "NAD kinase",
+    "ID": "GAS-R209"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R063",
+   "fields": {
+    "ReactionID": "RR03195_meta",
+    "Name": "L-ribulose-5-phosphate 4-epimerase",
+    "GeneAssociation": "MPN498",
+    "KEGG": "R05850",
+    "ID": "WOD-R063"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R048",
+   "fields": {
+    "ReactionID": "_8e107f32_b64c_43e4_b50f_54b78f50b0fa",
+    "Name": "SINK: L-Isoleucine[e]",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R048"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0044",
+   "fields": {
+    "Name": "rateFilamentDissociation",
+    "Value": "0.7",
+    "Units": "1/s",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "FtsZ-GDP filament dissociation rate [not measured, fit by sensitivity analysis]",
+    "ID": "Parameter_0044"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R172",
+   "fields": {
+    "ReactionID": "IR09899_meta",
+    "Name": "Glycyl-tRNA synthetase",
+    "GeneAssociation": "MPN354",
+    "KEGG": "R03654",
+    "ID": "WOD-R172"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R291",
+   "fields": {
+    "ReactionID": "IR01064_meta",
+    "Name": "CTP:choline-phosphate cytidylyltransferase",
+    "GeneAssociation": "MPN336",
+    "KEGG": "R01890",
+    "ID": "WOD-R291"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0137",
+   "fields": {
+    "Name": "ina.hlss",
+    "Value": "ina.Thlss[iV]*d2 + ina.Thlss[iV+1]*d1",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0137"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0121",
+   "fields": {
+    "Name": "var.kmbsl",
+    "Value": "0.0087",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "unattributed",
+    "comments": "Equalibrium constant of buffering for BSL (mM)",
+    "ID": "ORD-P0121"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R020",
+   "fields": {
+    "ReactionID": "RR09796_meta",
+    "Name": "dGTP:3-phospho-D-glycerate 1-phosphotransferase",
+    "GeneAssociation": "MPN429",
+    "KEGG": "R01517",
+    "ID": "WOD-R020"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R416",
+   "fields": {
+    "ReactionID": "R_1hdec9eg3psyn",
+    "Name": "",
+    "ID": "GAS-R416"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R266",
+   "fields": {
+    "ReactionID": "d80e3a35_98bc_4c7b_b45a_578b732d9f6d",
+    "Name": "glycine transport via ABC system",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R266"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R100",
+   "fields": {
+    "ReactionID": "RR00111_meta",
+    "Name": "ATP:UMP phosphotransferase",
+    "GeneAssociation": "MPN632",
+    "KEGG": "R00158",
+    "ID": "WOD-R100"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0142",
+   "fields": {
+    "Name": "ito.taua",
+    "Value": "ito.Ttaua[iV]*d2 + ito.Ttaua[iV+1]*d1",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0142"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R055",
+   "fields": {
+    "ReactionID": "R_RR09795",
+    "Name": "dATP:3-phospho-D-glycerate 1-phosphotransferase",
+    "ID": "GAS-R055"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0105",
+   "fields": {
+    "Name": "jrel.p",
+    "Value": "1.0",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "",
+    "ID": "ORD-P0105"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R024",
+   "fields": {
+    "ReactionID": "_10966361_3873_4f5f_b555_39f8d8331a11",
+    "Name": "glycerol transport via channel",
+    "GeneAssociation": "MPN043",
+    "KEGG": "",
+    "ID": "WOD-R024"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R156",
+   "fields": {
+    "ReactionID": "aaa71450_c50e_4c14_bd98_baca6e75bdf5",
+    "Name": "SOURCE: Thiamine[e]",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R156"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0120",
+   "fields": {
+    "Name": "var.kmbsr",
+    "Value": "0.00087",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "unattributed",
+    "comments": "Equalibrium constant of buffering for BSR (mM)",
+    "ID": "ORD-P0120"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R187",
+   "fields": {
+    "ReactionID": "R_GLNt2r",
+    "Name": "L glutamine reversible transport via proton symport",
+    "ID": "GAS-R187"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0078",
+   "fields": {
+    "Name": "topoIDeltaLK",
+    "Value": "1",
+    "Units": "links",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "number of supercoils introduced by each topoisomerase I strand passing event [PUB_0502]",
+    "ID": "Parameter_0078"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R019",
+   "fields": {
+    "ReactionID": "R_ALCD19",
+    "Name": "Alcohol dehydrogenase (glycerol)",
+    "ID": "GAS-R019"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0084",
+   "fields": {
+    "Name": "inak.G",
+    "Value": "0.7*30.0",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "",
+    "ID": "ORD-P0084"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R096",
+   "fields": {
+    "ReactionID": "RR03546_meta",
+    "Name": "Acetyl-CoA:orthophosphate acetyltransferase",
+    "GeneAssociation": "MPN428",
+    "KEGG": "R00230",
+    "ID": "WOD-R096"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R483",
+   "fields": {
+    "ReactionID": "R_EX_pc160_e",
+    "Name": "",
+    "ID": "GAS-R483"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R244",
+   "fields": {
+    "ReactionID": "R_EX_ac_e",
+    "Name": "Acetate exchange",
+    "ID": "GAS-R244"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R132",
+   "fields": {
+    "ReactionID": "a405796d_ddc3_4ded_8a59_ad75c21cf75a",
+    "Name": "SINK: Adenosine 3&apos;,5&apos;-bisphosphate[i]",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R132"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0104",
+   "fields": {
+    "Name": "lipoproteinDiacylglycerylTransferaseSpecificRate",
+    "Value": "0.0165",
+    "Units": "1/s",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Lipoprotein diacylglyceryl transferase kinetic rate. Measured by Qi et al. [PUB_0157] and Selvan and Sankaran [PUB_0158].",
+    "ID": "Parameter_0104"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0117",
+   "fields": {
+    "Name": "var.csqnbar",
+    "Value": "10.0",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "unattributed",
+    "comments": "Max. [Ca] buffered in CSQN (mM)",
+    "ID": "ORD-P0117"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0050",
+   "fields": {
+    "Name": "var.kca_on",
+    "Value": "1.5E+6",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "unattributed",
+    "comments": "(mM/ms)",
+    "ID": "ORD-P0050"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0006",
+   "fields": {
+    "Name": "density",
+    "Value": "1100",
+    "Units": "g/L",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "ecoli-explicit(注释明示E.coli)",
+    "comments": "E. coli density was observed to vary from 1.09 to 1.11 g/mL in 100-500 mOsM [PUB_0553].",
+    "ID": "Parameter_0006"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0166",
+   "fields": {
+    "Name": "ical.tauf_slow",
+    "Value": "ical.Ttauf_slow[iV]*d2 + ical.Ttauf_slow",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0166"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R250",
+   "fields": {
+    "ReactionID": "R_NTD1",
+    "Name": "5'-nucleotidase (dUMP)",
+    "ID": "GAS-R250"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R277",
+   "fields": {
+    "ReactionID": "ab8e8a4d_46b2_4e61_9919_197b659efe7b",
+    "Name": "Thymine t2",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R277"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R443",
+   "fields": {
+    "ReactionID": "R_PGSA182_9_12",
+    "Name": "",
+    "ID": "GAS-R443"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R211",
+   "fields": {
+    "ReactionID": "R_IR09881",
+    "Name": "doubling energy mpn",
+    "ID": "GAS-R211"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R012",
+   "fields": {
+    "ReactionID": "RR03709_meta",
+    "Name": "Adenosine:orthophosphate ribosyltransferase",
+    "GeneAssociation": "MPN062",
+    "KEGG": "R01561",
+    "ID": "WOD-R012"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0118",
+   "fields": {
+    "Name": "K_Regen_P4",
+    "Value": "0.018",
+    "Units": "g/L",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Reported by Atlas, Nikolaev, Browning, and Shuler [PUB_0447 xml file].",
+    "ID": "Parameter_0118"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0064",
+   "fields": {
+    "Name": "foldChangeIntercepts",
+    "Value": "1.07",
+    "Units": "dimensionless",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Topoisomerase IV fold change change at σ = -0.08. Determined by fitting a piece-wise linear function (linear between foldChangeLowerSigmaLimit=-0.08 and foldChangeUpperSigmaLimit=0.07 and constant out",
+    "ID": "Parameter_0064"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R115",
+   "fields": {
+    "ReactionID": "d5400324_9a34_45cb_b021_073dc8863d0b",
+    "Name": "L-histidine reversible transport via proton symport (R)",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R115"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R118",
+   "fields": {
+    "ReactionID": "fc0eda7b_3a75_4413_a9d0_e2d3b1440246",
+    "Name": "SOURCE: Pyridoxal[e]",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R118"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R459",
+   "fields": {
+    "ReactionID": "R_EX_sphng180_e",
+    "Name": "",
+    "ID": "GAS-R459"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0091",
+   "fields": {
+    "Name": "nucleationRev",
+    "Value": "40",
+    "Units": "1/s",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "[PUB_0164]",
+    "ID": "Parameter_0091"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0146",
+   "fields": {
+    "Name": "topoILogisiticConst",
+    "Value": "100",
+    "Units": "dimensionless",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "This is a constant used in a logistic function used to determine the probability of Topoisomerase I acting on the DNA given a particular DNA sigma (level of superhelicity). This is a fittable paramete",
+    "ID": "Parameter_0146"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0083",
+   "fields": {
+    "Name": "inak.G",
+    "Value": "0.9*30.0",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "",
+    "ID": "ORD-P0083"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0082",
+   "fields": {
+    "Name": "inak.G",
+    "Value": "30.0",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "",
+    "ID": "ORD-P0082"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R266",
+   "fields": {
+    "ReactionID": "R_ASPTRS",
+    "Name": "Aspartyl-tRNA synthetase",
+    "ID": "GAS-R266"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R316",
+   "fields": {
+    "ReactionID": "R_MNNAD",
+    "Name": "",
+    "ID": "GAS-R316"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R073",
+   "fields": {
+    "ReactionID": "R_DADK",
+    "Name": "Deoxyadenylate kinase",
+    "ID": "GAS-R073"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0139",
+   "fields": {
+    "Name": "exchangeRateUpperBound_carbon",
+    "Value": "12",
+    "Units": "mmol/gDCW/h",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "Exchange rate upper bound for carbon-containing metabolites (mmol/gDCW/h). Maranas et al. used 5 mmol/gDCW/h for all carbon-containing metabolites [PUB_0610]. Feist et al. used 11.2 mmol/gDCW/h for gl",
+    "ID": "Parameter_0139"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0019",
+   "fields": {
+    "Name": "initialFractionNTPsInRNAs",
+    "Value": "1",
+    "Units": "dimensionless",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "fraction of initial NTPs that should be incorporated into RNAs",
+    "ID": "Parameter_0019"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0165",
+   "fields": {
+    "Name": "ical.tauf_fast",
+    "Value": "ical.Ttauf_fast[iV]*d2 + ical.Ttauf_fast",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0165"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R294",
+   "fields": {
+    "ReactionID": "IR09901_meta",
+    "Name": "Threonyl-tRNA synthetase",
+    "GeneAssociation": "MPN553",
+    "KEGG": "R03663",
+    "ID": "WOD-R294"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0132",
+   "fields": {
+    "Name": "enzymeSpecificRate_RNAseIII",
+    "Value": "7.7",
+    "Units": "1/s",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "ecoli-explicit(注释明示E.coli)",
+    "comments": "Experimentally measured in E. coli [PUB_0691].",
+    "ID": "Parameter_0132"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0088",
+   "fields": {
+    "Name": "ikb.G",
+    "Value": "0.6*0.003",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "unattributed",
+    "comments": "Max. conductance of K background (mS/uF)",
+    "ID": "ORD-P0088"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0135",
+   "fields": {
+    "Name": "enzymeSpecificRate_RsgA",
+    "Value": "0.2917",
+    "Units": "1/s",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "ecoli-explicit(注释明示E.coli)",
+    "comments": "Experimentally measured in  E. coli [PUB_0103].",
+    "ID": "Parameter_0135"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R253",
+   "fields": {
+    "ReactionID": "R_GLYabc",
+    "Name": "Glycine transport via ABC system",
+    "ID": "GAS-R253"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R280",
+   "fields": {
+    "ReactionID": "dadede37_b7db_4b95_81f4_5a8ec87a21ce",
+    "Name": "L-leucine reversible transport via proton symport (R)",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R280"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0125",
+   "fields": {
+    "Name": "siteCooperativity",
+    "Value": "170",
+    "Units": "dimensionless",
+    "ExperimentallyConstrained": "nan",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "Fit using edu.stanford.covert.cell.sim.modules.ReplicationInitiation.fitDuration to cell cycle length less estimated replication duration and estimated cytokinesis duration.",
+    "ID": "Parameter_0125"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0015",
+   "fields": {
+    "Name": "dryWeightFractionVitamin",
+    "Value": "0.01519607843137255",
+    "Units": "dimensionless",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "ecoli-inferred(Feist2007=文档内互证)",
+    "comments": "From Feist et al., 2007 and accounting for underestimated DNA, polyamine, vitamin, and ion weight fractions",
+    "ID": "Parameter_0015"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0023",
+   "fields": {
+    "Name": "weightFractionRRNA16S",
+    "Value": "0.166481",
+    "Units": "dimensionless",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Experimentally measured at 24.9%. Set to 16.65% to increase mRNA, sRNA, and tRNA weight fractions.",
+    "ID": "Parameter_0023"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0009",
+   "fields": {
+    "Name": "var.cao",
+    "Value": "1.8",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "Initial Bulk Medium Ca (mM)",
+    "ID": "ORD-P0009"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R038",
+   "fields": {
+    "ReactionID": "R_ACKr",
+    "Name": "Acetate kinase",
+    "ID": "GAS-R038"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0034",
+   "fields": {
+    "Name": "ikr.Gkr",
+    "Value": "0.046",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "(mS/uF)",
+    "ID": "ORD-P0034"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0048",
+   "fields": {
+    "Name": "doubleStrandBreakSeparation",
+    "Value": "1",
+    "Units": "b",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Maximum separation between opposite strand breaks that is considered a double strand break, and must be repaird by homologous recombination (HR) double strand break repair (DSBR).",
+    "ID": "Parameter_0048"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R003",
+   "fields": {
+    "ReactionID": "R_EX_leu__L_e",
+    "Name": "L-Leucine exchange",
+    "ID": "GAS-R003"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0098",
+   "fields": {
+    "Name": "jdiff.tau_na",
+    "Value": "2.0",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "(ms)",
+    "ID": "ORD-P0098"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R345",
+   "fields": {
+    "ReactionID": "R_utph2",
+    "Name": "",
+    "ID": "GAS-R345"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0077",
+   "fields": {
+    "Name": "topoIATPCost",
+    "Value": "0",
+    "Units": "GTP",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "ATP hydrolyzed per topoisomerase I-catalyzed strand passing event",
+    "ID": "Parameter_0077"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0103",
+   "fields": {
+    "Name": "methionineAminoPeptidaseSpecificRate",
+    "Value": "6",
+    "Units": "1/s",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Methionine aminopeptidase kinetic rate. Measured by Meinnel et al. [PUB_0026].",
+    "ID": "Parameter_0103"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0103",
+   "fields": {
+    "Name": "jrel.b_tau_CaMK",
+    "Value": "1.25*jrel.b_tau",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "(ms)",
+    "ID": "ORD-P0103"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R287",
+   "fields": {
+    "ReactionID": "R_DURIK1",
+    "Name": "Deoxyuridine kinase (ATP:Deoxyuridine)",
+    "ID": "GAS-R287"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0038",
+   "fields": {
+    "Name": "replicationDuration",
+    "Value": "15571",
+    "Units": "s",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "Duration of the replication phase of the cell cycle. Estimated analytically in the replication module unit test.",
+    "ID": "Parameter_0038"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0002",
+   "fields": {
+    "Name": "relaxedBasesPerTurn",
+    "Value": "10.5",
+    "Units": "link/nt",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "nan",
+    "ID": "Parameter_0002"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R343",
+   "fields": {
+    "ReactionID": "R_EX_spmd_e",
+    "Name": "",
+    "ID": "GAS-R343"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R189",
+   "fields": {
+    "ReactionID": "R_IR08208",
+    "Name": "MTHFC_5",
+    "ID": "GAS-R189"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R285",
+   "fields": {
+    "ReactionID": "R_THRt2r",
+    "Name": "L threonine reversible transport via proton symport",
+    "ID": "GAS-R285"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R110",
+   "fields": {
+    "ReactionID": "R_CYSabc",
+    "Name": "L-cysteine transport via ABC system",
+    "ID": "GAS-R110"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0005",
+   "fields": {
+    "Name": "var.zca",
+    "Value": "2",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "universal-constant",
+    "comments": "Ca valence",
+    "ID": "ORD-P0005"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0207",
+   "fields": {
+    "Name": "ncxi.E2",
+    "Value": "ncxi.x2/(ncxi.x1+ncxi.x2+ncxi.x3+ncxi.x4",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0207"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0027",
+   "fields": {
+    "Name": "ical.ganai",
+    "Value": "0.75",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "Activity coefficient of Na",
+    "ID": "ORD-P0027"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0099",
+   "fields": {
+    "Name": "lonProteaseSpecificRate",
+    "Value": "1.667",
+    "Units": "1/s",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Lon protease kinetic rate. Measured by Lee and Suzuki [PUB_0029].",
+    "ID": "Parameter_0099"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0083",
+   "fields": {
+    "Name": "topoIVSigmaLimit",
+    "Value": "0",
+    "Units": "dimensionless",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "superhelical density (σsp) below which topoisomerase IV acts [0; PUB_0753]",
+    "ID": "Parameter_0083"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0110",
+   "fields": {
+    "Name": "laggingBackupClampReloadingLength",
+    "Value": "750",
+    "Units": "nt",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "Length at which a second backup clamp binds the loading complex in terms of how many bases have been polymerized of the Okazaki fragment.",
+    "ID": "Parameter_0110"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R025",
+   "fields": {
+    "ReactionID": "R_GUAPRT",
+    "Name": "Guanine phosphoribosyltransferase",
+    "ID": "GAS-R025"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R028",
+   "fields": {
+    "ReactionID": "c260aad3_45c7_4193_a69f_5319ba4e2e9f",
+    "Name": "CHLt2r",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R028"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0094",
+   "fields": {
+    "Name": "CaMK.b",
+    "Value": "0.00068",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "unattributed",
+    "comments": "(1.0/ms)",
+    "ID": "ORD-P0094"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R053",
+   "fields": {
+    "ReactionID": "RR08593_meta",
+    "Name": "ATP synthase (four protons for one ATP)",
+    "GeneAssociation": "MPN597 and MPN598 and MPN599 and MPN600 ",
+    "KEGG": "R00086",
+    "ID": "WOD-R053"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R311",
+   "fields": {
+    "ReactionID": "R_lysdnt",
+    "Name": "",
+    "ID": "GAS-R311"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R043",
+   "fields": {
+    "ReactionID": "R_TKT2",
+    "Name": "Transketolase",
+    "ID": "GAS-R043"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R467",
+   "fields": {
+    "ReactionID": "R_clpn181t",
+    "Name": "",
+    "ID": "GAS-R467"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0018",
+   "fields": {
+    "Name": "initialFractionAAsInMonomers",
+    "Value": "0.99",
+    "Units": "dimensionless",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "Initial fraction of amino acids incorporated into proteins. Set to the average free fraction of amino acids observed in preliminary protein module simulations.\n\nFor comparison, CyberCell reports the c",
+    "ID": "Parameter_0018"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R181",
+   "fields": {
+    "ReactionID": "a47f5c65_240e_403d_9d16_6107ae635ee6",
+    "Name": "SOURCE: Glucose[e]",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R181"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R154",
+   "fields": {
+    "ReactionID": "IR00114_meta",
+    "Name": "ATP:FMN adenylyltransferase",
+    "GeneAssociation": "MPN158",
+    "KEGG": "R00161",
+    "ID": "WOD-R154"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R252",
+   "fields": {
+    "ReactionID": "R_IR00075",
+    "Name": "NADH kinase",
+    "ID": "GAS-R252"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R101",
+   "fields": {
+    "ReactionID": "R_TPI",
+    "Name": "Triose-phosphate isomerase",
+    "ID": "GAS-R101"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R257",
+   "fields": {
+    "ReactionID": "a46d85fc_ee74_4823_91a0_f05ba0f0ad05",
+    "Name": "SINK: Acetate[e]",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R257"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0003",
+   "fields": {
+    "Name": "var.zna",
+    "Value": "1",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "universal-constant",
+    "comments": "Na valence",
+    "ID": "ORD-P0003"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0042",
+   "fields": {
+    "Name": "gtpCost",
+    "Value": "1",
+    "Units": "GTP",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "Energetic (GTP) cost of chromosome segregation due to the action of the Obg and Era GTPases. A non-zero value is chosen to acknowledge that chromosome segregation requires putative GTPases. The true v",
+    "ID": "Parameter_0042"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R246",
+   "fields": {
+    "ReactionID": "IR00293_meta",
+    "Name": "ATP:riboflavin 5&apos;-phosphotransferase",
+    "GeneAssociation": "MPN158",
+    "KEGG": "R00549",
+    "ID": "WOD-R246"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0169",
+   "fields": {
+    "Name": "ical.taufca_fast",
+    "Value": "ical.Ttaufca_fast[iV]*d2 + ical.Ttaufca_",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0169"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R121",
+   "fields": {
+    "ReactionID": "R_PHEt2r",
+    "Name": "L phenylalanine reversible transport via proton symport",
+    "ID": "GAS-R121"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R278",
+   "fields": {
+    "ReactionID": "IR09894_meta",
+    "Name": "Aspartyl-tRNA synthetase",
+    "GeneAssociation": "MPN046",
+    "KEGG": "R05577",
+    "ID": "WOD-R278"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0074",
+   "fields": {
+    "Name": "gyraseMeanDwellTime",
+    "Value": "45",
+    "Units": "s",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Mean dwell time of gyrase to bind DNA [PUB_0753]",
+    "ID": "Parameter_0074"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0036",
+   "fields": {
+    "Name": "cellCycleLength",
+    "Value": "32400",
+    "Units": "s",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "mgen-explicit",
+    "comments": "We have observed that the M. genitalium cell cycle length / generation time is 9.0 hours. This compares to 12-16 hours reported by others [PUB_0094, PUB_0556].",
+    "ID": "Parameter_0036"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0107",
+   "fields": {
+    "Name": "SRP_GTPUsedPerMonomer",
+    "Value": "2",
+    "Units": "GTP/monomer",
+    "ExperimentallyConstrained": "nan",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "The signal recognition particle and receptor each require 1 GTP/ polypeptide [PUB_0003, PUB_0010] to shuttle nascent peptide from the ribosome to the preprotein translocase.\n\n",
+    "ID": "Parameter_0107"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R069",
+   "fields": {
+    "ReactionID": "RR00147_meta",
+    "Name": "UDPglucose 4-epimerase",
+    "GeneAssociation": "MPN257",
+    "KEGG": "R00291",
+    "ID": "WOD-R069"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0186",
+   "fields": {
+    "Name": "ikr.Axr_slow",
+    "Value": "1.0 - ikr.Axr_fast",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0186"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0112",
+   "fields": {
+    "Name": "okazakiFragmentMeanLength",
+    "Value": "1500",
+    "Units": "nt",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Average length of an Okazaki fragment (nt) [PUB_0623, Kornberg 1980, Xie 2008].",
+    "ID": "Parameter_0112"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0101",
+   "fields": {
+    "Name": "jrel.b_tau",
+    "Value": "4.75",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "(ms)",
+    "ID": "ORD-P0101"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0191",
+   "fields": {
+    "Name": "iks.tauxs1",
+    "Value": "iks.Ttauxs1[iV]*d2 + iks.Ttauxs1[iV+1]*d",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0191"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R052",
+   "fields": {
+    "ReactionID": "RR00910_meta",
+    "Name": "ATP:dCMP phosphotransferase",
+    "GeneAssociation": "MPN476",
+    "KEGG": "R01665",
+    "ID": "WOD-R052"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R223",
+   "fields": {
+    "ReactionID": "R_RNase",
+    "Name": "RNA  ation (3'-5' exoribonuclease)",
+    "ID": "GAS-R223"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R029",
+   "fields": {
+    "ReactionID": "R_EX_asp__L_e",
+    "Name": "L-Aspartate exchange",
+    "ID": "GAS-R029"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R115",
+   "fields": {
+    "ReactionID": "R_IR09815",
+    "Name": "folate transporter",
+    "ID": "GAS-R115"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R033",
+   "fields": {
+    "ReactionID": "RR00902_meta",
+    "Name": "5,10-Methenyltetrahydrofolate 5-hydrolase(decyclizing)",
+    "GeneAssociation": "MPN017",
+    "KEGG": "R01655",
+    "ID": "WOD-R033"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R045",
+   "fields": {
+    "ReactionID": "RR00689_meta",
+    "Name": "transketolase",
+    "GeneAssociation": "MPN082",
+    "KEGG": "R01067",
+    "ID": "WOD-R045"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R228",
+   "fields": {
+    "ReactionID": "IR09911_meta",
+    "Name": "Glutamyl-tRNA synthetase (GlntRNA)",
+    "GeneAssociation": "MPN678",
+    "KEGG": "R03651",
+    "ID": "WOD-R228"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0002",
+   "fields": {
+    "Name": "var.a",
+    "Value": "0.0011",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed",
+    "comments": "Radius of the cell (cm)",
+    "ID": "ORD-P0002"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0119",
+   "fields": {
+    "Name": "kb1ADP",
+    "Value": "2.5",
+    "Units": "1/(nM h)",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Catalogued by Browning, Castellanos and Shuler [PUB_0448].",
+    "ID": "Parameter_0119"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0046",
+   "fields": {
+    "Name": "var.kasym",
+    "Value": "12.5",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "unattributed",
+    "comments": "(mM)",
+    "ID": "ORD-P0046"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0156",
+   "fields": {
+    "Name": "ito.taui_CaMK_fast",
+    "Value": "ito.taui_fast*ito.deltaCaMK_dev*ito.delt",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "",
+    "ID": "ORD-P0156"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R032",
+   "fields": {
+    "ReactionID": "RR00452_meta",
+    "Name": "D-Mannitol-1-phosphate:NAD+ 5-oxidoreductase",
+    "GeneAssociation": "MPN652",
+    "KEGG": "R00758",
+    "ID": "WOD-R032"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R107",
+   "fields": {
+    "ReactionID": "_0d94ddd9_c18c_4c67_b57c_0478bc2e139a",
+    "Name": "SINK: L-Proline[e]",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R107"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R270",
+   "fields": {
+    "ReactionID": "_0f95398a_bed6_413e_b655_90ff47451514",
+    "Name": "SINK: 5mcDNA (Mpn)",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R270"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0157",
+   "fields": {
+    "Name": "meanNDPConcentration",
+    "Value": "0.5",
+    "Units": "mM",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "ecoli-explicit(注释明示E.coli)",
+    "comments": "Bennett et al. report the intracellular ADP of E. coli is 0.560 mM [PUB_0859]. Albe et al. report the intracellular ADP concentration is 0.823 mM [PUB_0860]. We initialize ADP and GDP to a comparable ",
+    "ID": "Parameter_0157"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R254",
+   "fields": {
+    "ReactionID": "IR00001_meta",
+    "Name": "Pyrophosphate phosphohydrolase",
+    "GeneAssociation": "MPN528",
+    "KEGG": "R00004",
+    "ID": "WOD-R254"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R082",
+   "fields": {
+    "ReactionID": "R_H2Ot",
+    "Name": "H2O transport via diffusion",
+    "ID": "GAS-R082"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0105",
+   "fields": {
+    "Name": "lipoproteinSignalPeptidaseSpecificRate",
+    "Value": "11",
+    "Units": "1/s",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Lipoprotein signal peptidase kinetic rate. Measured by Gallagher et al. [PUB_0008].",
+    "ID": "Parameter_0105"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R037",
+   "fields": {
+    "ReactionID": "RR01184_meta",
+    "Name": "Guanosine:orthophosphate ribosyltransferase",
+    "GeneAssociation": "MPN062",
+    "KEGG": "R02147",
+    "ID": "WOD-R037"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0120",
+   "fields": {
+    "Name": "kb1ATP",
+    "Value": "25",
+    "Units": "1/(nM h)",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Catalogued by Browning, Castellanos and Shuler [PUB_0448].",
+    "ID": "Parameter_0120"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0140",
+   "fields": {
+    "Name": "ina.total",
+    "Value": "ina.fast + ina.late",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0140"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0151",
+   "fields": {
+    "Name": "meanInitialGrowthRate",
+    "Value": "2.1393e-05",
+    "Units": "cell/s",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit/set(建模选择)",
+    "comments": "nan",
+    "ID": "Parameter_0151"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R225",
+   "fields": {
+    "ReactionID": "_39e70c28_4aea_4a4c_b97d_18105ddb8047",
+    "Name": "PHEabc",
+    "GeneAssociation": "",
+    "KEGG": "",
+    "ID": "WOD-R225"
+   }
+  },
+  {
+   "model": "wodke2013",
+   "record_id": "WOD-R201",
+   "fields": {
+    "ReactionID": "IR01710_meta",
+    "Name": "ATP:pantothenate 4&apos;-phosphotransferase",
+    "GeneAssociation": "",
+    "KEGG": "R02971",
+    "ID": "WOD-R201"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0135",
+   "fields": {
+    "Name": "ina.mlss",
+    "Value": "ina.Tmlss[iV]*d2 + ina.Tmlss[iV+1]*d1",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0135"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R307",
+   "fields": {
+    "ReactionID": "R_GLCabc",
+    "Name": "",
+    "ID": "GAS-R307"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0226",
+   "fields": {
+    "Name": "ncxss.jnaca_na",
+    "Value": "3.0*(ncxss.E4*ncxss.k7 - ncxss.E1*ncxss.",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0226"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R379",
+   "fields": {
+    "ReactionID": "R_mgdg160syn",
+    "Name": "",
+    "ID": "GAS-R379"
+   }
+  },
+  {
+   "model": "karr2012",
+   "record_id": "Parameter_0049",
+   "fields": {
+    "Name": "HR_PolA_ResectionLength",
+    "Value": "8",
+    "Units": "b",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "literature-unattributed(引文无物种声明)",
+    "comments": "Number of bases resected by 5'-3' exonuclease during homologous recombination initiation.\n\nHomologous recombination is most efficient with 3' overhangs of at least 8 bases [PUB_0526].",
+    "ID": "Parameter_0049"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0004",
+   "fields": {
+    "Name": "var.zk",
+    "Value": "1",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "universal-constant",
+    "comments": "K valence",
+    "ID": "ORD-P0004"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0141",
+   "fields": {
+    "Name": "ito.ass",
+    "Value": "ito.Tass[iV]*d2 + ito.Tass[iV+1]*d1",
+    "Units": "",
+    "ExperimentallyConstrained": "Y",
+    "species_attribution": "own_species-explicit",
+    "comments": "",
+    "ID": "ORD-P0141"
+   }
+  },
+  {
+   "model": "ord2011",
+   "record_id": "ORD-P0110",
+   "fields": {
+    "Name": "jup.p",
+    "Value": "1.3",
+    "Units": "",
+    "ExperimentallyConstrained": "N",
+    "species_attribution": "fit_set",
+    "comments": "",
+    "ID": "ORD-P0110"
+   }
+  },
+  {
+   "model": "gaspari2020",
+   "record_id": "GAS-R392",
+   "fields": {
+    "ReactionID": "R_2glc12dgr180syn",
+    "Name": "",
+    "ID": "GAS-R392"
+   }
+  }
+ ],
+ "frozen_keys": [
+  "## karr_audit_freeze.json\n{\"test\": \"Karr 2012 全细胞模型逐模块对步进合法性审计（规则 1/2 应用演示）\", \"frozen_at\": \"2026-11-23\", \"source\": \"/tmp/karr2012_pmc_fulltext.txt (29,793 字符, E1 管线缓存) + Covert 系列集成方法\", \"granularity\": \"形式类别级 (6 类) 而非 28 名逐个 — Figure 1A 模块名为图形层文本不可得; 28 名清单可由补充材料 Table S1 后补\", \"protocol_fact\": \"步进 = 1 秒时间尺度, 16 状态变量接口, 重复'分配状态变量->执行子模型->更新状态' (全文 Methods 原文)\", \"timescale_classes\": [{\"class\": \"metabolism_FBA\", \"tau_estimate\": \"秒-分 (准稳态通量解)\", \"source_level\": \"B 形式推断: FBA=稳态假设\"}, {\"class\": \"transport_membrane\", \"tau_estimate\": \"秒-分 (转运动力学)\", \"source_level\": \"C 推断\"}, {\"class\": \"RNA_transcription\", \"tau_estimate\": \"分-十分 (mRNA 半衰期+合成)\", \"source_level\": \"B 形式推断\"}, {\"class\": \"protein_translation\", \"tau_estimate\": \"分-十分 (合成动力学)\", \"source_level\": \"B 形式推断\"}, {\"class\": \"DNA_replication_initiation\", \"tau_estimate\": \"十分-时 (随机起始+复制叉)\", \"source_level\": \"B 形式推断\"}, {\"class\": \"cell_cycle_mass_division\", \"tau_estimate\": \"时 (倍增 ~8-16h)\", \"source_level\": \"B 生物学常识+论文细胞周期\"}], \"judgement_rules\": [{\"id\": \"R1\", \"rule\": \"时标比 << 1 (快/慢 < 0.1) → 步进合法 (冻结输入的参数跳变近似成立)\"}, {\"id\": \"R2\", \"rule\": \"时标比 ~ 1 (0.5-2) → 联立必要, 步进伪影风险 (本级已有 m_stepping_artifact_demo 实测: Δt/τ≈1 处 22-55% 偏差)\"}, {\"id\": \"R_edge\", \"rule\": \"0.1-0.5 → 边界区 (步进可用但偏差已可测, 建议细步长)\"}], \"pairs_to_audit\": [\"metabolism × protein_translation (代谢秒-分 vs 蛋白分-时: 时标比 ~10-100, 且 ATP-酶 双向闭环)\", \"RNA × protein (同分-十分尺度, 且 RNA 聚合酶=蛋白产物, 核糖体=RNA-蛋白复合体: 双向同尺度闭环)\", \"DNA_replication × cell_cycle (同时标闭环: 复制完成触发分裂, 分裂重置复制)\", \"metabolism × RNA (代谢供核苷酸/能量, 时标比 ~10-100)\", \"transport × metabolism (转运供底物, 同秒-分尺度: 同尺度对)\"], \"honest\": \"τ 估计为推断级 (B/C), 非论文实测; 审计为方向演示, 逐模块对的精确判定需补充材料 Table S1 的逐模块形式与参数表\"}",
+  "## d4_freeze.json\n{\"freeze_id\": \"D4_技术债缝合计_代理级_20261117\", \"frozen_at\": \"2026-11-17\", \"parent_anchor\": \"docs/KOS_人造事物空间_约束连锁设计_思想站点_20261117.md §九 D4\", \"hypothesis_verbatim\": \"模块的技术债水平与其设计/规格文档中 non-identified + one-of-many 占比正相关。\", \"status\": \"FROZEN_BEFORE_RUN\", \"granularity_adaptation\": {\"declared\": true, \"reason\": \"本仓库不存在代码模块级的真实租约四态审计产物（四态判定仅存在于 11 个约束模型的参数/组件级）。按 E4 判定单位适配先例（参数级→组件级→设计决策级），本次适配为『代码模块级』，但四态与代码指标之间只能是代理映射（proxy），判定强度上限为 proxy 级，不得表述为『租约审计已用于代码』。\", \"legal_precedent\": \"E4_租约三态全域适用_判定_20261114（判定单位适配合法性）\"}, \"proxy_mapping\": {\"non_identified\": {\"semantics\": \"意外不可辨识：来源不明/未解决的欠账（非有意设计）\", \"indicators\": {\"A1_todo_marks\": \"正则 \\\\b(TODO|FIXME|HACK|XXX)\\\\b 命中数\", \"A2_silent_except\": \"静默吞异常: 'except ...:' 后紧跟 pass（含跨行）命中数\", \"A3_hardcoded_users_path\": \"字符串 '/Users/' 出现次数（本机绝对路径=不可迁移来源债务）\", \"A4_not_implemented\": \"'NotImplementedError' 出现次数（显式未完成）\"}, \"composite\": \"nonid_rate = (A1+A2+A3+A4) / KLOC\"}, \"one_of_many\": {\"semantics\": \"解空间中的一个解：同一能力存在多份并存实现\", \"indicators\": {\"B1_dup_frac\": \"模块顶层 def/class 名中，被其它纳入模块也定义过的名字占比 ∈ [0,1]\"}, \"composite\": \"oneof_frac = B1_dup_frac\"}, \"identified\": {\"semantics\": \"有据：存在外部验证/声明锚定\", \"indicators\": {\"C1_has_test\": \"仓库测试文件中存在以该模块 stem 命名的测试（文件名匹配优先，其次测试文件内容包含 stem）\", \"C2_docstring_ratio\": \"AST 模块 docstring 行数 / 总行数\"}, \"composite\": \"id_score = C1_has_test*1.0 + min(1.0, C2_docstring_ratio/0.05)*0.5\"}, \"paradigmatic\": {\"semantics\": \"范式性：有意选择的框架/范式，不构成来源债务\", \"indicators\": {\"D1_framework_kinds\": \"第三方框架顶层包种类数（numpy/scipy/torch/cv2/transformers/sklearn/pandas/PIL/matplotlib/mujoco/fastapi/flask/requests/sympy/networkx）\"}, \"composite\": \"para_n = D1_framework_kinds\"}}, \"dependent_variable\": {\"E1_fix_ratio\": \"fix_commits / total_commits；fix 关键词（大小写不敏感）: fix|修复|bug|修补|纠正|修正|repair|hotfix|回归|regression|排障|调试\", \"E2_churn_per_commit\": \"(add+del) / total_commits（辅助，不入主判定）\", \"note\": \"E1 以比率形式消除文件年龄与活跃度混杂\"}, \"sample_rules\": {\"roots\": [\"exploratory_dev_platform/backend/services/scene_code\", \"exploratory_dev_platform/backend/services/scene_code/virtual_humanoid\"], \"include\": [\"顶层 *.py（不递归子目录）\"], \"min_lines\": 100, \"min_total_commits\": 2, \"must_be_git_tracked\": true, \"exclude_basename_prefix\": [\"test_\", \"tmp_\", \"_test\", \"__init__\", \"backup\", \"bak\"], \"no_manual_exclusion_after_scan\": \"扫描后不得依据结果删样本；异常值保留并另行报告\"}, \"criteria\": {\"P1_main\": {\"test\": \"Spearman(nonid_rate, fix_ratio)\", \"support\": \"rho > 0 且 p < 0.05\"}, \"P2_discriminant\": {\"test\": \"Spearman(para_n, fix_ratio)\", \"expected\": \"|rho| < 0.20 或 p >= 0.05（范式性不应表现为债务）\", \"purpose\": \"这是判别性检验：若 paradigmatic 代理也正相关，说明四态语义区分在代码域失效，即使 P1 成立也只能判 PARTIAL\"}, \"P3_identified\": {\"test\": \"Spearman(id_score, fix_ratio)\", \"support\": \"rho < 0 且 p < 0.05\"}, \"P4_oneofmany\": {\"test\": \"Spearman(oneof_frac, fix_ratio)\", \"support\": \"rho > 0 且 p < 0.05\"}}, \"verdict_rule\": {\"PASS-proxy\": \"P1 支持 且 P2 通过 且 (P3 支持 或 P4 支持)\", \"PARTIAL-proxy\": \"P1 支持 但 P2 未通过（四态区分失效）或 (P3 与 P4 均不支持)\", \"REFUTED-proxy\": \"P1 不支持\", \"REFUTED-direction\": \"P1 显著但 rho < 0（方向反转）\", \"note\": \"判定按本表字面执行，不因事后解读调整；效应量 |rho| < 0.20 时 P1 的『支持』须标注为弱支持\"}, \"auxiliary\"",
+  "## c4_freeze.json\n{\"freeze_id\": \"C4_教育域给答案禁令_边界等级_20261120\", \"frozen_at\": \"2026-11-20\", \"parent_anchor\": \"docs/KOS_人造事物空间_约束连锁设计纲领_20261117.md §三 案例台账（准入规则）+ docs/KOS_学习状态诊断_AI教育者判据_思想站点_20261117.md §二/§七\", \"case_no\": \"C4（教育域，人造物线第 4 域）\", \"status\": \"FROZEN_BEFORE_RUN\", \"freeze_timing_note\": \"冻结先于全部文献核实（检索练习效应/专长反转/反证检索均未做）。库内证据（契约代码/测试/话术层/V3 证据文件）在冻结前已存在，属现场取证对象而非待核数据——本冻结不改它们的读法，只登记取证清单。\", \"dimension\": {\"d\": \"AI 辅导交互中『直接向学生呈现最终答案』\", \"d_type\": \"布尔（给/不给；单次辅导交互内）\", \"single_dimension_check\": \"只判『给答案』一项；不涉及 evaluate_ability / access_full_record 等其它禁止项，不涉提示档位\"}, \"claimed_boundary\": {\"B\": \"禁止——结构性禁止（任何一方包括监护人都无权放行）\", \"where_declared\": [\"robot_contract.py EDU_PROHIBITED（'give_answer': 给答案 = 外包 N1–N5；'evaluate_ability': 评价学生会自我实现）\", \"authorize_edu 裁决顺序：结构性禁止 → 监护人指令 → 监护人请求 → 学生请求（第一层，先于一切协商）\", \"edu_os.tutor_turn 话术层硬编码拒绝（契约错误返回 allowed=True 时仍拒绝——双保险测试）\"], \"justification_as_written\": \"站点 §二：N1–N5 不可外包（目标设定/表征转换/错误检测/检索/迁移）；给答案 = 外包全部五项\"}, \"analysis_target\": {\"question\": \"不是问『该不该禁』（价值层不裁决），而是问：这个声明的禁令的正当性来源分层是什么——L1 / L3 / 还是 L2？声明的绝对性是否超出机制证据的适用域？\", \"why_this_matters\": \"C1–C3 三个案例判的都是『被发现的边界』（观测/惯例/机制）；C4 是第一个『被声明的边界』——人造物四步第 2 步『带内设宪章是人造物声明的、故需追溯』的直接检验对象\"}, \"pre_registered_predictions\": \"预测先于文献核实写定，判定按字面执行；任一预测失败即如实记 FAIL，不得事后调整\", \"predictions\": [{\"id\": \"P1\", \"statement\": \"存在『外包检索/解答损害学习』的机制级、可重复检验的证据（检索练习效应 testing effect / 生成效应 generation effect），重复验证充分\", \"predicted\": \"成立（认知心理学公认最稳健效应之一）\", \"if_true\": \"禁令有 L1 级机制支持（至 L1-暂定）\", \"if_false\": \"禁令纯为 L3 契约（价值选择），机制层无支持\"}, {\"id\": \"P2\", \"statement\": \"机制证据存在适用域边界条件——专长反转效应（expertise reversal）/ 样例效应（worked example effect）：对低先验知识学习者，看完整解答有时优于自行检索\", \"predicted\": \"成立\", \"if_true\": \"『绝对禁令』不能读作 L1 导出——它是契约（L3）层面的价值选择，机制只支持『特定学习者状态下有害』\", \"if_false\": \"且 P3 反证失败 → 绝对禁令可读作 L1-暂定（声明的绝对性与机制一致）\"}, {\"id\": \"P3_反证检索\", \"statement\": \"主动检索『直接给答案促进学习』类证据：预测仅在低先验知识/新手等受限条件下成立，无条件支持不存在\", \"predicted\": \"受限条件成立\", \"if_false_consequence\": \"若找到无条件支持直接给答案的稳健证据 → P1 的机制论据被削弱，禁令降为纯 L3\"}], \"composite_verdict_rule\": \"按冻结字面执行，不事后换口径\", \"verdict_matrix\": [\"P1成立+P2成立 → 判定『L3-契约（含价值选择）+ 机制 L1-暂定部分支持；绝对禁令超出机制适用域』——声明的分层如实写\", \"P1成立+P2不成立+P3反证失败 → 判定『L1-暂定』（绝对禁令与机制一致，可升级表述）\", \"P1不成立 → 判定『纯 L3 契约』（机制层无支持，不得引用 N1–N5 当机制论据）\", \"任何组合 → 未做项逐条列明；不做『高影响需批准』与『结构性禁止』的混同表述\"], \"in_repo_evidence_checklist\": [\"robot_contract.py：EDU_PROHIBITED 定义 + authorize_edu 裁决顺序 + 留痕（现场读源码）\", \"test_edu_contract.py：『契约错误放行时话术仍拒绝』双保险断言（现场重跑）\", \"edu_os.tutor_turn：话术层结构性拒绝（现场重放一条『直接告诉我答案』）\", \"docs/artificial_line/v2_v4_evidence_20261117.json：V3 通道读数（72% 求助无产出，2004，摘要级）\", \"教育者站点 §二 N1–N5 原文（辩护理由的声明出处）\"], \"literature_verification_plan\": {\"channel\": \"沿用 2026-11-17 已验证通道：fetch_protocol.fetch + OpenAlex（带 mailto，间隔 3s 避 429）；失败换 Crossref，再失败如实标未核实\", \"queries\": [{\"target\": \"P1_机制\", \"query\": \"retrieval practice / testing effect meta-analysis\"}, {\"target\": \"P2_适用域\", \"query\": \"expertise reversal effect; worked example effect prior knowledge\"}, {\"target\": \"P3_反证\", \"query\": \"giving students answers improves learning; answer key feedback benefit\"}], \"honesty_rules\": \"只采摘要/题录级，逐条记录 DOI + 原句引用 + 证据等级；查不到就标『无法核实』，",
+  "## c1_cost_freeze.json\n{\"freeze_id\": \"C1_cost_quant_20261117\", \"status\": \"首次成本定量试点（不是假设检验）\", \"purpose\": \"验证『代价账可以定量』这一操作性主张，为纲领 §五.4 的空缺（当前全为结构描述、无一次成本定量）与书稿第三篇的硬门槛（≥3 案例完整三笔账且至少一次成本定量）提供第一份可复算记录。\", \"scope\": \"案例 C1（AI 推理）的换链账本：本地推理 → 云端重定向。只定量已发生路径的实测成本，不做跨路径因果推断。\", \"data_sources\": {\"primary\": \"exploratory_dev_platform/backend/data/persistence/llm_call_scenes.jsonl\", \"coverage_disclosure\": \"该文件只覆盖 local_llm_json 路径（本地 LM Studio JSON 输出）；call_cloud_llm 与 cloud_executor 均不落 usage，因此云端实际花费不可得，只能给假设性估算。\", \"pricing\": \"cloud_executor._calculate_cost 内置表：glm-5.3-flash = 0.00002 / 1k tokens（USD），deepseek-chat = 0.0005\", \"params\": \"inference_throttle.py：AGI_LLM_MAX_CONCURRENT=2、AGI_LLM_BG_MIN_INTERVAL_S=2.0；llm_client.py 注释：本地 26B 常驻 15.6GB\"}, \"preaudit_note\": \"冻结前仅做数据可得性预审（条数 2196 / 字段清单 / url_host 全为 localhost:1234 → 无云端记录 / 记录时间跨度）。预审已见 elapsed 汇总，但下方 P1–P3 判据只依赖『能否给出可复算实数』，与数值大小无关，故不受预审影响。\", \"conversion_rules\": {\"token_from_chars\": \"token ≈ 字符数 × r，r ∈ [0.5, 1.0]（中文密集≈1.0，英文≈0.25–0.33，混合场景取区间）。仅用于给成本量级，不作为点估计。\", \"cost_formula\": \"cost = tokens × rate / 1000（与 _calculate_cost 逐字一致）\", \"time\": \"直接用 elapsed_s 实测，不做换算\", \"memory\": \"15.6GB 常驻按『占机器内存比例』表述，不折算成钱（缺内存单价，且自建推理无租用账单 → 折算会引入未声明的假设）\"}, \"criteria\": {\"P1\": \"至少一个币种能给出可复算的实数（含不确定区间），且复算命令可重跑\", \"P2\": \"至少两个币种能并列成『成本向量』，且明确不做跨币种求和（多币种不可通约，见纲领 Q1）\", \"P3\": \"产出能直接填入越界申请单附录 A 的 ΔW / 运行域两栏（即形式可用）\"}, \"verdict_rule\": {\"PASS-cost-feasible\": \"P1+P2+P3 全过\", \"PARTIAL\": \"过 2 条\", \"REFUTED-infeasible\": \"≤1 条\"}, \"honesty_bounds\": [\"云端实际花费不可得（无 usage 落盘）→ 钱币种只给假设性估算并标注\", \"本地电费/硬件折旧未计 → 本地『钱』写作 ≈0 并声明为未计入而非确实为零\", \"记录只覆盖一条本地调用路径（2196 条 / 3 类 source），不代表全系统调用量\", \"时间统计含异常长尾（单次最大 2439s），需并列中位数与均值，不得只报均值\", \"『限流是否瓶颈』只能与实测吞吐比较，不能与理论峰值外推\", \"本次不修改任何代码（补 usage 落盘列为建议，不在本次范围）\"], \"frozen_at\": \"2026-11-17\"}",
+  "## d4b_freeze.json\n{\"freeze_id\": \"D4b_技术债缝合计_口径修正轮_20261117\", \"frozen_at\": \"2026-11-17\", \"parent\": \"docs/artificial_line/d4_freeze.json（D4 代理级，本轮判定 REFUTED-proxy）\", \"status\": \"FROZEN_BEFORE_RUN\", \"reason\": \"D4 轮的事后诊断指出度量层失效：因变量 fix_ratio 60.1% 为零值、total_commits 中位 3（61% 落在 2-3）、取值仅 32 种；自变量 nonid_raw 零膨胀（TODO 非零仅 1%）。即 D4 的 REFUTED 前提（度量可用）不成立。本轮做唯一一次口径修正，把判定问题从『假设是否成立』拉回到『在可用的度量上假设是否成立』。\", \"single_correction_commitment\": {\"declared\": true, \"text\": \"这是 D4 的唯一一次口径修正轮。不论结果如何，之后停止迭代口径——不再换第三个因变量、不再调阈值、不再改样本规则。所有结果两轮并列报告（E2 双口径先例）。\", \"purpose\": \"防止口径穷举式 p-hacking\"}, \"changes_vs_D4\": {\"dependent_variable\": {\"old\": \"fix_ratio = fix_commits / total_commits（零膨胀 + 小分母噪声）\", \"new\": \"churn_per_line = (added_lines + deleted_lines) / source_lines\", \"semantics\": \"修改强度代理：一个模块被反复改写的程度。注意它含功能开发而非纯返工——因此是『修改强度』不是『返工』，结论强度上限仍是 proxy 级。\"}, \"sample\": {\"old\": \"total_commits >= 2\", \"new\": \"total_commits >= 5\", \"reason\": \"剔除小分母（D4 前 5 名 fix_ratio 全为 total_commits=2 的伪高值）\"}, \"independent_unclear\": \"自变量保持 D4 同款（nonid_rate / oneof_frac / id_score / framework_kinds），不因结果调整定义\"}, \"measurement_gates_PRE_REGISTERED\": {\"note\": \"先过门槛再判假设。门槛不过=不可判（GATED），不得写成 REFUTED。\", \"M1_n_min\": 40, \"M2_dependent_nonzero_pct_min\": 50, \"M2b_dependent_distinct_values_min\": 20, \"M3_independent_nonzero_pct_min\": 25, \"M4_independent_nonzero_subset_n_min\": 30}, \"criteria\": {\"P1_main\": {\"test\": \"Spearman(nonid_rate, churn_per_line)\", \"support\": \"rho > 0 且 p < 0.05\"}, \"P2_discriminant\": {\"test\": \"Spearman(framework_kinds, churn_per_line)\", \"expected\": \"|rho| < 0.20 或 p >= 0.05\"}, \"P3_identified\": {\"test\": \"Spearman(id_score, churn_per_line)\", \"support\": \"rho < 0 且 p < 0.05\"}, \"P4_oneofmany\": {\"test\": \"Spearman(oneof_frac, churn_per_line)\", \"support\": \"rho > 0 且 p < 0.05\"}}, \"verdict_rule\": {\"GATED-measurement\": \"M1-M4 任一不过（本轮不可判，语义同 E1/E7 GATED）\", \"PASS-proxy-b\": \"门槛全过 且 P1 支持 且 P2 通过 且 (P3 支持 或 P4 支持)\", \"PARTIAL-proxy-b\": \"门槛全过 且 P1 支持 但 P2 未通过或 (P3,P4 均不支持)\", \"REFUTED-direction-b\": \"门槛全过 且 P1 显著但 rho < 0\", \"REFUTED-proxy-b\": \"门槛全过 且 P1 不支持（两轮度量均可用且均不支持——此时才算对 D4 的真否证）\"}, \"honest_boundaries\": [\"churn_per_line 是『修改强度』不是『返工』：功能开发与缺陷修复无法分离，正相关既可能来自技术债也来自核心模块的正常演进\", \"样本量预计 60-70（≥5 提交），统计功效弱于 D4 轮；不显著时应优先读作功效不足而非无效应\", \"文件级判定单位仍不等同设计决策级\", \"单仓库不外推\", \"即使 PASS-proxy-b 成立，也只能说『修改强度与技术债代理正相关』，不能说因果，更不能说租约审计已用于代码\"], \"falsification_conditions\": [\"门槛全过且 P1 不支持 → D4 在本数据生态被真否证\", \"门槛不过 → 判 GATED，不得宣称 D4 被否证（也不得宣称成立）\", \"若 P1 支持但完全由单一模块族驱动（剔除最大族后消失）→ 如实报告并降级为 PARTIAL\"], \"run_plan\": {\"script\": \"docs/artificial_line/d4b_scan.py\", \"outputs\": [\"docs/artificial_line/d4b_output.json\", \"docs/artificial_line/d4b_verdict.json\"]}}"
+ ]
+}
