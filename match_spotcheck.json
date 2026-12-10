@@ -1,0 +1,90 @@
+{
+ "spotcheck_high": [
+  {
+   "j": 1.0,
+   "w": "dGTP:3-phospho-D-glycerate 1-phosphotransferase",
+   "g": "dGTP:3-phospho-D-glycerate 1-phosphotransferase"
+  },
+  {
+   "j": 1.0,
+   "w": "glycerol transport via channel",
+   "g": "glycerol transport via channel"
+  },
+  {
+   "j": 1.0,
+   "w": "arginine/ornithine antiporter",
+   "g": "Arginine/ornithine antiporter"
+  },
+  {
+   "j": 1.0,
+   "w": "ATP:carbamate phosphotransferase",
+   "g": "ATP:carbamate phosphotransferase"
+  },
+  {
+   "j": 1.0,
+   "w": "transketolase",
+   "g": "Transketolase"
+  },
+  {
+   "j": 1.0,
+   "w": "ATP synthase (four protons for one ATP)",
+   "g": "ATP synthase (four protons for one ATP)"
+  },
+  {
+   "j": 1.0,
+   "w": "Dihydrofolate:NAD+ oxidoreductase",
+   "g": "Dihydrofolate:NAD+ oxidoreductase"
+  },
+  {
+   "j": 1.0,
+   "w": "dATP:3-phospho-D-glycerate 1-phosphotransferase",
+   "g": "dATP:3-phospho-D-glycerate 1-phosphotransferase"
+  },
+  {
+   "j": 1.0,
+   "w": "D-Ribose 1,5-phosphomutase",
+   "g": "D-Ribose 1,5-phosphomutase"
+  },
+  {
+   "j": 1.0,
+   "w": "CO2 transporter via diffusion",
+   "g": "CO2 transporter via diffusion"
+  }
+ ],
+ "spotcheck_low": [],
+ "wodke_unmatched": {
+  "n": 208,
+  "identified": 97,
+  "rate": 0.466
+ },
+ "gaspari_unmatched_rate": 0.614,
+ "j_histogram": {
+  "0.75": 2,
+  "0.86": 1,
+  "1.0": 95
+ },
+ "below1_pairs": [
+  {
+   "j": 0.8571,
+   "w": "cytidine transport in via proton symport, reversible",
+   "g": "Cytidine transport in via proton symport",
+   "w_id": "d460b66d_b6ca_4491_9060_9aeed966a5b7",
+   "g_id": "R_CYTDt2"
+  },
+  {
+   "j": 0.75,
+   "w": "ATP:deoxyguanosine 5&apos;-phosphotransferase",
+   "g": "ATP:deoxyguanosine 5'-phosphotransferase",
+   "w_id": "RR03808_meta",
+   "g_id": "R_DGNSKm"
+  },
+  {
+   "j": 0.75,
+   "w": "dATP:pyruvate O2-phosphotransferase (R)",
+   "g": "dATP:pyruvate 2-O-phosphotransferase",
+   "w_id": "IR07969_meta",
+   "g_id": "R_DAPOP"
+  }
+ ],
+ "exact_name_pairs": 95
+}
