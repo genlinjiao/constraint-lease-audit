@@ -1,0 +1,127 @@
+scope,group,author_class,coder_class,n
+overall,all,identified,identified,62
+overall,all,identified,one-of-many,4
+overall,all,identified,non-identified,23
+overall,all,one-of-many,identified,5
+overall,all,one-of-many,one-of-many,23
+overall,all,one-of-many,non-identified,28
+overall,all,non-identified,identified,0
+overall,all,non-identified,one-of-many,0
+overall,all,non-identified,non-identified,6
+model,karr2012,identified,identified,11
+model,karr2012,identified,one-of-many,2
+model,karr2012,identified,non-identified,8
+model,karr2012,one-of-many,identified,0
+model,karr2012,one-of-many,one-of-many,6
+model,karr2012,one-of-many,non-identified,7
+model,karr2012,non-identified,identified,0
+model,karr2012,non-identified,one-of-many,0
+model,karr2012,non-identified,non-identified,6
+model,ord2011,identified,identified,19
+model,ord2011,identified,one-of-many,1
+model,ord2011,identified,non-identified,1
+model,ord2011,one-of-many,identified,1
+model,ord2011,one-of-many,one-of-many,4
+model,ord2011,one-of-many,non-identified,6
+model,ord2011,non-identified,identified,0
+model,ord2011,non-identified,one-of-many,0
+model,ord2011,non-identified,non-identified,0
+model,wodke2013,identified,identified,24
+model,wodke2013,identified,one-of-many,0
+model,wodke2013,identified,non-identified,0
+model,wodke2013,one-of-many,identified,0
+model,wodke2013,one-of-many,one-of-many,5
+model,wodke2013,one-of-many,non-identified,11
+model,wodke2013,non-identified,identified,0
+model,wodke2013,non-identified,one-of-many,0
+model,wodke2013,non-identified,non-identified,0
+model,gaspari2020,identified,identified,8
+model,gaspari2020,identified,one-of-many,1
+model,gaspari2020,identified,non-identified,14
+model,gaspari2020,one-of-many,identified,4
+model,gaspari2020,one-of-many,one-of-many,8
+model,gaspari2020,one-of-many,non-identified,4
+model,gaspari2020,non-identified,identified,0
+model,gaspari2020,non-identified,one-of-many,0
+model,gaspari2020,non-identified,non-identified,0
+rule_group,boundary/gap construct,identified,identified,0
+rule_group,boundary/gap construct,identified,one-of-many,0
+rule_group,boundary/gap construct,identified,non-identified,0
+rule_group,boundary/gap construct,one-of-many,identified,4
+rule_group,boundary/gap construct,one-of-many,one-of-many,12
+rule_group,boundary/gap construct,one-of-many,non-identified,14
+rule_group,boundary/gap construct,non-identified,identified,0
+rule_group,boundary/gap construct,non-identified,one-of-many,0
+rule_group,boundary/gap construct,non-identified,non-identified,0
+rule_group,explicit species/document anchor,identified,identified,26
+rule_group,explicit species/document anchor,identified,one-of-many,1
+rule_group,explicit species/document anchor,identified,non-identified,1
+rule_group,explicit species/document anchor,one-of-many,identified,0
+rule_group,explicit species/document anchor,one-of-many,one-of-many,0
+rule_group,explicit species/document anchor,one-of-many,non-identified,0
+rule_group,explicit species/document anchor,non-identified,identified,0
+rule_group,explicit species/document anchor,non-identified,one-of-many,0
+rule_group,explicit species/document anchor,non-identified,non-identified,0
+rule_group,fit/model construct,identified,identified,0
+rule_group,fit/model construct,identified,one-of-many,0
+rule_group,fit/model construct,identified,non-identified,0
+rule_group,fit/model construct,one-of-many,identified,1
+rule_group,fit/model construct,one-of-many,one-of-many,10
+rule_group,fit/model construct,one-of-many,non-identified,13
+rule_group,fit/model construct,non-identified,identified,0
+rule_group,fit/model construct,non-identified,one-of-many,0
+rule_group,fit/model construct,non-identified,non-identified,0
+rule_group,GPR anchor,identified,identified,8
+rule_group,GPR anchor,identified,one-of-many,1
+rule_group,GPR anchor,identified,non-identified,14
+rule_group,GPR anchor,one-of-many,identified,0
+rule_group,GPR anchor,one-of-many,one-of-many,0
+rule_group,GPR anchor,one-of-many,non-identified,0
+rule_group,GPR anchor,non-identified,identified,0
+rule_group,GPR anchor,non-identified,one-of-many,0
+rule_group,GPR anchor,non-identified,non-identified,0
+rule_group,KEGG + gene anchor,identified,identified,22
+rule_group,KEGG + gene anchor,identified,one-of-many,0
+rule_group,KEGG + gene anchor,identified,non-identified,0
+rule_group,KEGG + gene anchor,one-of-many,identified,0
+rule_group,KEGG + gene anchor,one-of-many,one-of-many,0
+rule_group,KEGG + gene anchor,one-of-many,non-identified,0
+rule_group,KEGG + gene anchor,non-identified,identified,0
+rule_group,KEGG + gene anchor,non-identified,one-of-many,0
+rule_group,KEGG + gene anchor,non-identified,non-identified,0
+rule_group,literature citation anchor,identified,identified,4
+rule_group,literature citation anchor,identified,one-of-many,2
+rule_group,literature citation anchor,identified,non-identified,8
+rule_group,literature citation anchor,one-of-many,identified,0
+rule_group,literature citation anchor,one-of-many,one-of-many,0
+rule_group,literature citation anchor,one-of-many,non-identified,0
+rule_group,literature citation anchor,non-identified,identified,0
+rule_group,literature citation anchor,non-identified,one-of-many,0
+rule_group,literature citation anchor,non-identified,non-identified,0
+rule_group,unattributed/no citation anchor,identified,identified,0
+rule_group,unattributed/no citation anchor,identified,one-of-many,0
+rule_group,unattributed/no citation anchor,identified,non-identified,0
+rule_group,unattributed/no citation anchor,one-of-many,identified,0
+rule_group,unattributed/no citation anchor,one-of-many,one-of-many,0
+rule_group,unattributed/no citation anchor,one-of-many,non-identified,0
+rule_group,unattributed/no citation anchor,non-identified,identified,0
+rule_group,unattributed/no citation anchor,non-identified,one-of-many,0
+rule_group,unattributed/no citation anchor,non-identified,non-identified,6
+rule_group,KEGG-only anchor,identified,identified,0
+rule_group,KEGG-only anchor,identified,one-of-many,0
+rule_group,KEGG-only anchor,identified,non-identified,0
+rule_group,KEGG-only anchor,one-of-many,identified,0
+rule_group,KEGG-only anchor,one-of-many,one-of-many,1
+rule_group,KEGG-only anchor,one-of-many,non-identified,1
+rule_group,KEGG-only anchor,non-identified,identified,0
+rule_group,KEGG-only anchor,non-identified,one-of-many,0
+rule_group,KEGG-only anchor,non-identified,non-identified,0
+rule_group,gene-only anchor,identified,identified,2
+rule_group,gene-only anchor,identified,one-of-many,0
+rule_group,gene-only anchor,identified,non-identified,0
+rule_group,gene-only anchor,one-of-many,identified,0
+rule_group,gene-only anchor,one-of-many,one-of-many,0
+rule_group,gene-only anchor,one-of-many,non-identified,0
+rule_group,gene-only anchor,non-identified,identified,0
+rule_group,gene-only anchor,non-identified,one-of-many,0
+rule_group,gene-only anchor,non-identified,non-identified,0

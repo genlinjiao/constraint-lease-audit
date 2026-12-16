@@ -1,0 +1,1363 @@
+{
+ "schema_version": "1.4",
+ "produced_at": "2026-11-14 00:09",
+ "criteria_frozen": {
+  "frozen_at": "2026-11-13",
+  "principle": "判据先于分布——机械规则冻结后才执行映射；规则从 Karr CSV 现有列推导，零新增判读",
+  "uniqueness_semantics": {
+   "identified": "有实验测量约束锚定唯一值（引文/注释显式或互证；跨物种的租约缺陷已由 source_type 表达，uniqueness 只测值的唯一性）",
+   "one-of-many": "拟合/优化/建模选择产生的解空间一个解（BAAIWorm Par14 \"one of the possible solutions\" 同语义）",
+   "non-identified": "来源不明或不可审计",
+   "null": "未声明（缺口可见）"
+  },
+  "karr_rules": [
+   {
+    "id": "R1",
+    "rule": "species_attribution 前缀 'fit/set' → one-of-many",
+    "rationale": "拟合=解空间选择，拟合有效≠参数唯一可辨识"
+   },
+   {
+    "id": "R2",
+    "rule": "species_attribution 后缀 '-explicit' 或 '-inferred' → identified",
+    "rationale": "实验测量显式声明或文档互证锚定唯一值"
+   },
+   {
+    "id": "R3",
+    "rule": "species_attribution 'literature-unattributed' 且 comments 含 'PUB_' → identified",
+    "rationale": "引文测量锚定唯一值；物种未声明已由 source_type=unattributed 表达"
+   },
+   {
+    "id": "R4",
+    "rule": "species_attribution 'literature-unattributed' 且 comments 无锚 → non-identified",
+    "rationale": "来源不明（无引文锚即无约束来源）"
+   },
+   {
+    "id": "R5",
+    "rule": "不匹配以上 → None（未声明）",
+    "rationale": "保守兜底，缺口可见"
+   }
+  ],
+  "ecell_judgements": [
+   {
+    "entry": "ecell:model_genes_120",
+    "uniqueness": "identified",
+    "basis": "M. genitalium 基因组注释锚定（Fraser 1995 TIGR 测序）"
+   },
+   {
+    "entry": "ecell:fillin_genes_7",
+    "uniqueness": "one-of-many",
+    "basis": "建模者功能补位=假设选择"
+   },
+   {
+    "entry": "ecell:kinetic_params",
+    "uniqueness": "one-of-many",
+    "basis": "建模者估计主导（正文自认 \"by estimations\"）"
+   }
+  ],
+  "baaiworm_judgements": [
+   {
+    "entry": "baaiworm:structure_layer",
+    "uniqueness": "identified",
+    "basis": "连接组/形态实验真实（§9.13.6 第三条结构层）"
+   },
+   {
+    "entry": "baaiworm:conductance_layer",
+    "uniqueness": "one-of-many",
+    "basis": "正文自承全部电导经 optimization tuned；Par14 自承 one of the possible solutions"
+   },
+   {
+    "entry": "baaiworm:environment_layer",
+    "uniqueness": "non-identified",
+    "basis": "编译二进制固化不可审计（§9.13.5）=不可辨识"
+   }
+  ]
+ },
+ "karr_2012": {
+  "source_csv": "闭合定理审计附件_Karr2012参数冻结约束清单_20261113.csv",
+  "rows": 154,
+  "distribution": {
+   "identified": 90,
+   "non-identified": 28,
+   "one-of-many": 36
+  },
+  "rule_hits": {
+   "R2": 27,
+   "R4": 28,
+   "R1": 36,
+   "R3": 63
+  },
+  "tagged": [
+   {
+    "id": "Parameter_0001",
+    "name": "equilibriumSuperhelicalDensity",
+    "value": "-0.06",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0002",
+    "name": "relaxedBasesPerTurn",
+    "value": "10.5",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0003",
+    "name": "supercoiledSuperhelicalDensityTolerance",
+    "value": "0.1",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0004",
+    "name": "numFtsZSubunitsPerFilament",
+    "value": "9",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0005",
+    "name": "numFtsZSubunitsPerNm",
+    "value": "0.23",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0006",
+    "name": "density",
+    "value": "1100",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0007",
+    "name": "cellInitialDryWeight",
+    "value": "3.93e-15",
+    "species_attribution": "mgen-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0008",
+    "name": "dryWeightFractionCarbohydrate",
+    "value": "0.00516418150588235",
+    "species_attribution": "gallisepticum-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0009",
+    "name": "dryWeightFractionDNA",
+    "value": "0.1688",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0010",
+    "name": "dryWeightFractionIon",
+    "value": "0.00980392156862745",
+    "species_attribution": "ecoli-inferred",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0011",
+    "name": "dryWeightFractionLipid",
+    "value": "0.0568059965647059",
+    "species_attribution": "gallisepticum-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0012",
+    "name": "dryWeightFractionPolyamine",
+    "value": "0.01323529411764706",
+    "species_attribution": "ecoli-inferred",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0013",
+    "name": "dryWeightFractionProtein",
+    "value": "0.619701780705882",
+    "species_attribution": "gallisepticum-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0014",
+    "name": "dryWeightFractionRNA",
+    "value": "0.0929552671058823",
+    "species_attribution": "gallisepticum-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0015",
+    "name": "dryWeightFractionVitamin",
+    "value": "0.01519607843137255",
+    "species_attribution": "ecoli-inferred",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0016",
+    "name": "fractionWetWeight",
+    "value": "0.7",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0017",
+    "name": "initialBiomassConcentration",
+    "value": "0.003",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0018",
+    "name": "initialFractionAAsInMonomers",
+    "value": "0.99",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0019",
+    "name": "initialFractionNTPsInRNAs",
+    "value": "1",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0020",
+    "name": "timeAveragedCellWeight",
+    "value": "1.4427",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0021",
+    "name": "geneExpressionRobustness",
+    "value": "1",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0022",
+    "name": "weightFractionMRNA",
+    "value": "0.2",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0023",
+    "name": "weightFractionRRNA16S",
+    "value": "0.166481",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0024",
+    "name": "weightFractionRRNA23S",
+    "value": "0.334408",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0025",
+    "name": "weightFractionRRNA5S",
+    "value": "0.01311",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0026",
+    "name": "weightFractionSRNA",
+    "value": "0.024",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0027",
+    "name": "weightFractionTRNA",
+    "value": "0.262",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0028",
+    "name": "stateExpectations",
+    "value": "0.86",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0029",
+    "name": "stateExpectations",
+    "value": "0.01",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0030",
+    "name": "stateExpectations",
+    "value": "0.12",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0031",
+    "name": "stateExpectations",
+    "value": "0.01",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0036",
+    "name": "cellCycleLength",
+    "value": "32400",
+    "species_attribution": "mgen-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0037",
+    "name": "cytokinesisDuration",
+    "value": "3869",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0038",
+    "name": "replicationDuration",
+    "value": "15571",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0039",
+    "name": "replicationInitiationDuration",
+    "value": "12960",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0040",
+    "name": "smcSepNt",
+    "value": "7130",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0041",
+    "name": "smcSepProbCenter",
+    "value": "2800",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0042",
+    "name": "gtpCost",
+    "value": "1",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0043",
+    "name": "rateFilamentBindingMembrane",
+    "value": "0.7",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0044",
+    "name": "rateFilamentDissociation",
+    "value": "0.7",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0045",
+    "name": "rateFtsZGtpHydrolysis",
+    "value": "0.15",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0046",
+    "name": "strandBreakClassifiction_doubleStrandBreakSeparation",
+    "value": "10",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0047",
+    "name": "strandBreakClassifiction_segmentLength",
+    "value": "216",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0048",
+    "name": "doubleStrandBreakSeparation",
+    "value": "1",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0049",
+    "name": "HR_PolA_ResectionLength",
+    "value": "8",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0050",
+    "name": "HR_RecA_Spacing",
+    "value": "3",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0051",
+    "name": "HR_RecU_CleavagePosition",
+    "value": "3",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0052",
+    "name": "HR_RecU_CleavageSequence",
+    "value": "WTTS",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0053",
+    "name": "HR_RuvAB_JunctionMigrationHop",
+    "value": "2.2",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0054",
+    "name": "NER_PcrA_StepSize",
+    "value": "1",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0055",
+    "name": "NER_UvrABC_IncisionMargin3",
+    "value": "4",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0056",
+    "name": "NER_UvrABC_IncisionMargin5",
+    "value": "7",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0057",
+    "name": "RM_EcoD_MethylationPosition",
+    "value": "3",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0058",
+    "name": "RM_EcoD_RecognitionSequence",
+    "value": "TTANNNNNNNGTCY",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0059",
+    "name": "RM_EcoD_RestrictionPosition",
+    "value": "nan",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0060",
+    "name": "RM_MunI_MethylationPosition",
+    "value": "3",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0061",
+    "name": "RM_MunI_RecognitionSequence",
+    "value": "CAATTG",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0062",
+    "name": "RM_MunI_RestrictionPosition",
+    "value": "1",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0063",
+    "name": "foldChangeIntercepts",
+    "value": "3.57",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0064",
+    "name": "foldChangeIntercepts",
+    "value": "1.07",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0065",
+    "name": "foldChangeIntercepts",
+    "value": "0.56",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0066",
+    "name": "foldChangeLowerSigmaLimit",
+    "value": "-0.08",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0067",
+    "name": "foldChangeSlopes",
+    "value": "42.8",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0068",
+    "name": "foldChangeSlopes",
+    "value": "1.1",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0069",
+    "name": "foldChangeSlopes",
+    "value": "-7.4",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0070",
+    "name": "foldChangeUpperSigmaLimit",
+    "value": "0.07",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0071",
+    "name": "gyraseActivityRate",
+    "value": "1.2",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0072",
+    "name": "gyraseATPCost",
+    "value": "2",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0073",
+    "name": "gyraseDeltaLK",
+    "value": "-2",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0074",
+    "name": "gyraseMeanDwellTime",
+    "value": "45",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0075",
+    "name": "gyraseSigmaLimit",
+    "value": "-0.1",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0076",
+    "name": "topoIActivityRate",
+    "value": "1",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0077",
+    "name": "topoIATPCost",
+    "value": "0",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0078",
+    "name": "topoIDeltaLK",
+    "value": "1",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0079",
+    "name": "topoISigmaLimit",
+    "value": "0",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0080",
+    "name": "topoIVActivityRate",
+    "value": "2.5",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0081",
+    "name": "topoIVATPCost",
+    "value": "2",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0082",
+    "name": "topoIVDeltaLK",
+    "value": "-2",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "non-identified",
+    "rule": "R4"
+   },
+   {
+    "id": "Parameter_0083",
+    "name": "topoIVSigmaLimit",
+    "value": "0",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0084",
+    "name": "activationFwd",
+    "value": "1.1",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0085",
+    "name": "activationRev",
+    "value": "0.01",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0086",
+    "name": "elongationFwd",
+    "value": "5100000",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0087",
+    "name": "elongationRev",
+    "value": "2.9",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0088",
+    "name": "exchangeFwd",
+    "value": "10000",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0089",
+    "name": "exchangeRev",
+    "value": "5000",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0090",
+    "name": "nucleationFwd",
+    "value": "4200000",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0091",
+    "name": "nucleationRev",
+    "value": "40",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0092",
+    "name": "growthAssociatedMaintenance",
+    "value": "59.81",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0093",
+    "name": "nonGrowthAssociatedMaintenance",
+    "value": "8.39",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0094",
+    "name": "ftsHProteaseEnergyCost",
+    "value": "8.3",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0095",
+    "name": "ftsHProteaseFragmentLength",
+    "value": "15",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0096",
+    "name": "ftsHProteaseSpecificRate",
+    "value": "3",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0097",
+    "name": "lonProteaseEnergyCost",
+    "value": "6",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0098",
+    "name": "lonProteaseFragmentLength",
+    "value": "20",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0099",
+    "name": "lonProteaseSpecificRate",
+    "value": "1.667",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0100",
+    "name": "oligoendopeptidaseFSpecificRate",
+    "value": "27.474",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0101",
+    "name": "proteinMisfoldingRate",
+    "value": "1e-06",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0102",
+    "name": "deformylaseSpecificRate",
+    "value": "38",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0103",
+    "name": "methionineAminoPeptidaseSpecificRate",
+    "value": "6",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0104",
+    "name": "lipoproteinDiacylglycerylTransferaseSpecificRate",
+    "value": "0.0165",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0105",
+    "name": "lipoproteinSignalPeptidaseSpecificRate",
+    "value": "11",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0106",
+    "name": "preproteinTranslocase_aaTranslocatedPerATP",
+    "value": "35",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0107",
+    "name": "SRP_GTPUsedPerMonomer",
+    "value": "2",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0108",
+    "name": "translocaseSpecificRate",
+    "value": "2710000000000",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0109",
+    "name": "dnaPolymeraseElongationRate",
+    "value": "100",
+    "species_attribution": "mcapricolum-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0110",
+    "name": "laggingBackupClampReloadingLength",
+    "value": "750",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0111",
+    "name": "ligaseRate",
+    "value": "0.04",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0112",
+    "name": "okazakiFragmentMeanLength",
+    "value": "1500",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0113",
+    "name": "primerLength",
+    "value": "11",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0114",
+    "name": "ssbComplexSpacing",
+    "value": "30",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0115",
+    "name": "startingOkazakiLoopLength",
+    "value": "50",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0116",
+    "name": "k_inact",
+    "value": "424000000000000",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0117",
+    "name": "k_Regen",
+    "value": "125",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0118",
+    "name": "K_Regen_P4",
+    "value": "0.018",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0119",
+    "name": "kb1ADP",
+    "value": "2.5",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0120",
+    "name": "kb1ATP",
+    "value": "25",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0121",
+    "name": "kb2ADP",
+    "value": "0.61",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0122",
+    "name": "kb2ATP",
+    "value": "0.61",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0123",
+    "name": "kd1ADP",
+    "value": "20",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0124",
+    "name": "kd1ATP",
+    "value": "20",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0125",
+    "name": "siteCooperativity",
+    "value": "170",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0126",
+    "name": "stateCooperativity",
+    "value": "2",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0127",
+    "name": "peptidylTRNAHydrolaseSpecificRate",
+    "value": "0.7",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0128",
+    "name": "ribonucleaseRFragmentLength",
+    "value": "5",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0129",
+    "name": "enzymeEnergyCost_DeaD",
+    "value": "2.37",
+    "species_attribution": "bsubtilis-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0130",
+    "name": "enzymeEnergyCost_RsgA",
+    "value": "1",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0131",
+    "name": "enzymeSpecificRate_DeaD",
+    "value": "1.48",
+    "species_attribution": "bsubtilis-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0132",
+    "name": "enzymeSpecificRate_RNAseIII",
+    "value": "7.7",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0133",
+    "name": "enzymeSpecificRate_RNAseJ",
+    "value": "0.37",
+    "species_attribution": "bsubtilis-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0134",
+    "name": "enzymeSpecificRate_RNAseP",
+    "value": "6",
+    "species_attribution": "bsubtilis-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0135",
+    "name": "enzymeSpecificRate_RsgA",
+    "value": "0.2917",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0136",
+    "name": "rnaPolymeraseElongationRate",
+    "value": "50",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0137",
+    "name": "ribosomeElongationRate",
+    "value": "16",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0138",
+    "name": "tmRNABindingProbability",
+    "value": "1e-05",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0139",
+    "name": "exchangeRateUpperBound_carbon",
+    "value": "12",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0140",
+    "name": "exchangeRateUpperBound_noncarbon",
+    "value": "20",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0141",
+    "name": "minimumAverageExpression",
+    "value": "12",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0142",
+    "name": "nInitMax",
+    "value": "2",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0143",
+    "name": "nSpecBoundMax",
+    "value": "2",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0144",
+    "name": "minTRnaCnt",
+    "value": "7",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0145",
+    "name": "rnaPolymeraseCollisionMeanDwellTime",
+    "value": "1.7",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0146",
+    "name": "topoILogisiticConst",
+    "value": "100",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0147",
+    "name": "gyrLogisiticConst",
+    "value": "-100",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0148",
+    "name": "macromoleculeStateInitializationVariation",
+    "value": "2.9",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0149",
+    "name": "macromoleculeStateInitializationGrowthFactor",
+    "value": "1",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0150",
+    "name": "initialGrowthFilterWidth",
+    "value": "0.25",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0151",
+    "name": "meanInitialGrowthRate",
+    "value": "2.1393e-05",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0152",
+    "name": "ssbDissociationRate",
+    "value": "0.3",
+    "species_attribution": "literature-unattributed",
+    "uniqueness": "identified",
+    "rule": "R3"
+   },
+   {
+    "id": "Parameter_0153",
+    "name": "minimumAverageExpression",
+    "value": "12",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0154",
+    "name": "dryWeightFractionNucleotide",
+    "value": "0.01833748",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0155",
+    "name": "cellInitialMassVariation",
+    "value": "0.05",
+    "species_attribution": "fit/set",
+    "uniqueness": "one-of-many",
+    "rule": "R1"
+   },
+   {
+    "id": "Parameter_0156",
+    "name": "meanNTPConcentration",
+    "value": "5",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0157",
+    "name": "meanNDPConcentration",
+    "value": "0.5",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   },
+   {
+    "id": "Parameter_0158",
+    "name": "meanNMPConcentration",
+    "value": "0.2",
+    "species_attribution": "ecoli-explicit",
+    "uniqueness": "identified",
+    "rule": "R2"
+   }
+  ]
+ },
+ "ecell_1999": {
+  "model_level_entries": [
+   {
+    "entry": "ecell:model_genes_120",
+    "uniqueness": "identified",
+    "basis": "M. genitalium 基因组注释锚定（Fraser 1995 TIGR 测序）"
+   },
+   {
+    "entry": "ecell:fillin_genes_7",
+    "uniqueness": "one-of-many",
+    "basis": "建模者功能补位=假设选择"
+   },
+   {
+    "entry": "ecell:kinetic_params",
+    "uniqueness": "one-of-many",
+    "basis": "建模者估计主导（正文自认 \"by estimations\"）"
+   }
+  ]
+ },
+ "baaiworm_2024": {
+  "layered_entries": [
+   {
+    "entry": "baaiworm:structure_layer",
+    "uniqueness": "identified",
+    "basis": "连接组/形态实验真实（§9.13.6 第三条结构层）"
+   },
+   {
+    "entry": "baaiworm:conductance_layer",
+    "uniqueness": "one-of-many",
+    "basis": "正文自承全部电导经 optimization tuned；Par14 自承 one of the possible solutions"
+   },
+   {
+    "entry": "baaiworm:environment_layer",
+    "uniqueness": "non-identified",
+    "basis": "编译二进制固化不可审计（§9.13.5）=不可辨识"
+   }
+  ]
+ },
+ "note": "uniqueness 打标产物——v1.4 字段从提案级转实际数据；Karr 逐参数（机械映射）/E-Cell 模型级/BAAIWorm 按层（§9.13.6 类型学第三条）"
+}

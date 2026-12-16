@@ -1,0 +1,11 @@
+rule_group,n,agree_n,disagree_n,raw_agreement,kappa,identified_to_non_identified
+boundary/gap construct,30,12,18,0.4,0.0,0
+explicit species/document anchor,28,26,2,0.9286,0.0,1
+fit/model construct,24,10,14,0.4167,0.0,0
+GPR anchor,23,8,15,0.3478,0.0,14
+KEGG + gene anchor,22,22,0,1.0,,0
+literature citation anchor,14,4,10,0.2857,0.0,8
+unattributed/no citation anchor,6,6,0,1.0,,0
+KEGG-only anchor,2,1,1,0.5,0.0,0
+gene-only anchor,2,2,0,1.0,,0
+TOTAL,151,91,60,0.6026,0.3954,23

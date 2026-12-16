@@ -1,0 +1,1037 @@
+{
+  "sample": {
+    "n_sampled": 160,
+    "n_valid": 151,
+    "n_excluded_missing_author_uniqueness": 9,
+    "excluded_by_model": {
+      "ord2011": 8,
+      "gaspari2020": 1
+    },
+    "valid_by_model": {
+      "wodke2013": 40,
+      "gaspari2020": 39,
+      "karr2012": 40,
+      "ord2011": 32
+    }
+  },
+  "identifiability": {
+    "overall": {
+      "raw_agreement": 0.6026,
+      "kappa": 0.3954,
+      "kappa_bootstrap_ci_95": [
+        0.3057,
+        0.4941
+      ],
+      "n": 151,
+      "confusion_matrix_author_rows_coder_cols": {
+        "identified": {
+          "identified": 62,
+          "one-of-many": 4,
+          "non-identified": 23
+        },
+        "one-of-many": {
+          "identified": 5,
+          "one-of-many": 23,
+          "non-identified": 28
+        },
+        "non-identified": {
+          "identified": 0,
+          "one-of-many": 0,
+          "non-identified": 6
+        }
+      }
+    },
+    "by_model": {
+      "karr2012": {
+        "raw_agreement": 0.575,
+        "kappa": 0.403,
+        "n": 40,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 11,
+            "one-of-many": 2,
+            "non-identified": 8
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 6,
+            "non-identified": 7
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 6
+          }
+        }
+      },
+      "ord2011": {
+        "raw_agreement": 0.7188,
+        "kappa": 0.4754,
+        "n": 32,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 19,
+            "one-of-many": 1,
+            "non-identified": 1
+          },
+          "one-of-many": {
+            "identified": 1,
+            "one-of-many": 4,
+            "non-identified": 6
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        }
+      },
+      "wodke2013": {
+        "raw_agreement": 0.725,
+        "kappa": 0.5339,
+        "n": 40,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 24,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 5,
+            "non-identified": 11
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        }
+      },
+      "gaspari2020": {
+        "raw_agreement": 0.4103,
+        "kappa": 0.1853,
+        "n": 39,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 8,
+            "one-of-many": 1,
+            "non-identified": 14
+          },
+          "one-of-many": {
+            "identified": 4,
+            "one-of-many": 8,
+            "non-identified": 4
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        }
+      }
+    },
+    "rule_groups": {
+      "boundary/gap construct": {
+        "n": 30,
+        "raw_agreement": 0.4,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 4,
+            "one-of-many": 12,
+            "non-identified": 14
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "explicit species/document anchor": {
+        "n": 28,
+        "raw_agreement": 0.9286,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 26,
+            "one-of-many": 1,
+            "non-identified": 1
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 1
+      },
+      "fit/model construct": {
+        "n": 24,
+        "raw_agreement": 0.4167,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 1,
+            "one-of-many": 10,
+            "non-identified": 13
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "GPR anchor": {
+        "n": 23,
+        "raw_agreement": 0.3478,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 8,
+            "one-of-many": 1,
+            "non-identified": 14
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 14
+      },
+      "KEGG + gene anchor": {
+        "n": 22,
+        "raw_agreement": 1.0,
+        "kappa": null,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 22,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "literature citation anchor": {
+        "n": 14,
+        "raw_agreement": 0.2857,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 4,
+            "one-of-many": 2,
+            "non-identified": 8
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 8
+      },
+      "unattributed/no citation anchor": {
+        "n": 6,
+        "raw_agreement": 1.0,
+        "kappa": null,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 6
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "KEGG-only anchor": {
+        "n": 2,
+        "raw_agreement": 0.5,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 1,
+            "non-identified": 1
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "gene-only anchor": {
+        "n": 2,
+        "raw_agreement": 1.0,
+        "kappa": null,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 2,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      }
+    },
+    "rule_ids": {
+      "gaspari2020:R-GPR": {
+        "n": 23,
+        "raw_agreement": 0.3478,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 8,
+            "one-of-many": 1,
+            "non-identified": 14
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 14
+      },
+      "wodke2013:R-KEGG-GENE": {
+        "n": 22,
+        "raw_agreement": 1.0,
+        "kappa": null,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 22,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "ord2011:R-HUMAN": {
+        "n": 16,
+        "raw_agreement": 1.0,
+        "kappa": null,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 16,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "karr2012:R3": {
+        "n": 14,
+        "raw_agreement": 0.2857,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 4,
+            "one-of-many": 2,
+            "non-identified": 8
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 8
+      },
+      "karr2012:R1": {
+        "n": 13,
+        "raw_agreement": 0.4615,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 6,
+            "non-identified": 7
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "wodke2013:R-SINKSOURCE": {
+        "n": 8,
+        "raw_agreement": 0.375,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 3,
+            "non-identified": 5
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "gaspari2020:R-SINKSOURCE": {
+        "n": 7,
+        "raw_agreement": 0.2857,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 1,
+            "one-of-many": 2,
+            "non-identified": 4
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "karr2012:R2": {
+        "n": 7,
+        "raw_agreement": 1.0,
+        "kappa": null,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 7,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "gaspari2020:R-TRANSPORT-GAP": {
+        "n": 6,
+        "raw_agreement": 0.6667,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 2,
+            "one-of-many": 4,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "karr2012:R4": {
+        "n": 6,
+        "raw_agreement": 1.0,
+        "kappa": null,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 6
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "wodke2013:R-TRANSPORT-GAP": {
+        "n": 6,
+        "raw_agreement": 0.1667,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 1,
+            "non-identified": 5
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "ord2011:R-INAK": {
+        "n": 5,
+        "raw_agreement": 0.2,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 1,
+            "non-identified": 4
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "ord2011:R-CACYC": {
+        "n": 4,
+        "raw_agreement": 0.75,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 3,
+            "non-identified": 1
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "ord2011:R-PHYS": {
+        "n": 3,
+        "raw_agreement": 1.0,
+        "kappa": null,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 3,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "gaspari2020:R-ENZYME-NOGPR": {
+        "n": 2,
+        "raw_agreement": 0.5,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 1,
+            "one-of-many": 1,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "ord2011:R-SCALE": {
+        "n": 2,
+        "raw_agreement": 0.0,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 1,
+            "one-of-many": 0,
+            "non-identified": 1
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "wodke2013:R-GENE-ONLY": {
+        "n": 2,
+        "raw_agreement": 1.0,
+        "kappa": null,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 2,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "wodke2013:R-KEGG-NOGENE": {
+        "n": 2,
+        "raw_agreement": 0.5,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 1,
+            "non-identified": 1
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "gaspari2020:R-BIOMASS-MECH": {
+        "n": 1,
+        "raw_agreement": 1.0,
+        "kappa": null,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 1,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      },
+      "ord2011:R-BATH": {
+        "n": 1,
+        "raw_agreement": 0.0,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 1
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 1
+      },
+      "ord2011:R-GEO": {
+        "n": 1,
+        "raw_agreement": 0.0,
+        "kappa": 0.0,
+        "confusion_matrix": {
+          "identified": {
+            "identified": 0,
+            "one-of-many": 1,
+            "non-identified": 0
+          },
+          "one-of-many": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          },
+          "non-identified": {
+            "identified": 0,
+            "one-of-many": 0,
+            "non-identified": 0
+          }
+        },
+        "identified_to_non_identified": 0
+      }
+    }
+  },
+  "source_type": {
+    "overall": {
+      "raw_agreement": 0.5497,
+      "kappa": 0.3988,
+      "n": 151,
+      "confusion_matrix_author_rows_coder_cols": {
+        "own_species": {
+          "own_species": 32,
+          "cross_species": 24,
+          "fit_set": 0,
+          "unattributed": 8
+        },
+        "cross_species": {
+          "own_species": 3,
+          "cross_species": 3,
+          "fit_set": 0,
+          "unattributed": 0
+        },
+        "fit_set": {
+          "own_species": 14,
+          "cross_species": 11,
+          "fit_set": 26,
+          "unattributed": 6
+        },
+        "unattributed": {
+          "own_species": 0,
+          "cross_species": 2,
+          "fit_set": 0,
+          "unattributed": 22
+        }
+      }
+    },
+    "by_model": {
+      "karr2012": {
+        "raw_agreement": 0.925,
+        "kappa": 0.8811,
+        "n": 40,
+        "confusion_matrix": {
+          "own_species": {
+            "own_species": 1,
+            "cross_species": 0,
+            "fit_set": 0,
+            "unattributed": 0
+          },
+          "cross_species": {
+            "own_species": 3,
+            "cross_species": 3,
+            "fit_set": 0,
+            "unattributed": 0
+          },
+          "fit_set": {
+            "own_species": 0,
+            "cross_species": 0,
+            "fit_set": 13,
+            "unattributed": 0
+          },
+          "unattributed": {
+            "own_species": 0,
+            "cross_species": 0,
+            "fit_set": 0,
+            "unattributed": 20
+          }
+        }
+      },
+      "ord2011": {
+        "raw_agreement": 0.9375,
+        "kappa": 0.8961,
+        "n": 32,
+        "confusion_matrix": {
+          "own_species": {
+            "own_species": 16,
+            "cross_species": 0,
+            "fit_set": 0,
+            "unattributed": 0
+          },
+          "cross_species": {
+            "own_species": 0,
+            "cross_species": 0,
+            "fit_set": 0,
+            "unattributed": 0
+          },
+          "fit_set": {
+            "own_species": 0,
+            "cross_species": 0,
+            "fit_set": 12,
+            "unattributed": 0
+          },
+          "unattributed": {
+            "own_species": 0,
+            "cross_species": 2,
+            "fit_set": 0,
+            "unattributed": 2
+          }
+        }
+      },
+      "wodke2013": {
+        "raw_agreement": 0.225,
+        "kappa": -0.0131,
+        "n": 40,
+        "confusion_matrix": {
+          "own_species": {
+            "own_species": 8,
+            "cross_species": 16,
+            "fit_set": 0,
+            "unattributed": 0
+          },
+          "cross_species": {
+            "own_species": 0,
+            "cross_species": 0,
+            "fit_set": 0,
+            "unattributed": 0
+          },
+          "fit_set": {
+            "own_species": 7,
+            "cross_species": 4,
+            "fit_set": 1,
+            "unattributed": 4
+          },
+          "unattributed": {
+            "own_species": 0,
+            "cross_species": 0,
+            "fit_set": 0,
+            "unattributed": 0
+          }
+        }
+      },
+      "gaspari2020": {
+        "raw_agreement": 0.1795,
+        "kappa": -0.0409,
+        "n": 39,
+        "confusion_matrix": {
+          "own_species": {
+            "own_species": 7,
+            "cross_species": 8,
+            "fit_set": 0,
+            "unattributed": 8
+          },
+          "cross_species": {
+            "own_species": 0,
+            "cross_species": 0,
+            "fit_set": 0,
+            "unattributed": 0
+          },
+          "fit_set": {
+            "own_species": 7,
+            "cross_species": 7,
+            "fit_set": 0,
+            "unattributed": 2
+          },
+          "unattributed": {
+            "own_species": 0,
+            "cross_species": 0,
+            "fit_set": 0,
+            "unattributed": 0
+          }
+        }
+      }
+    }
+  },
+  "identified_to_nonidentifed": {
+    "total": 23,
+    "by_rule_group": {
+      "literature citation anchor": 8,
+      "GPR anchor": 14,
+      "explicit species/document anchor": 1
+    }
+  },
+  "reconciliation": {
+    "deposited_initial_summary": {
+      "raw_agreement": 0.56,
+      "kappa": 0.327,
+      "n": 150
+    },
+    "reconciled_from_per_record_tables": {
+      "raw_agreement": 0.6026,
+      "kappa": 0.3954,
+      "n": 151
+    },
+    "cause": "six Karr R4 non-identified records were scored as disagreements in the initial joining, and one Wodke record (WOD-R277) was excluded by an earlier CSV export that omitted its author-side one-of-many label; the frozen JSON record restores it as a valid agreeing pair (150 -> 151 valid pairs)"
+  },
+  "matched_pair_block_analysis": {
+    "threshold": 0.7,
+    "matched_pairs_total": 98,
+    "matched_by_gaspari_rule": {
+      "R-GPR": 67,
+      "R-TRANSPORT-GAP": 24,
+      "R-BIOMASS-MECH": 6,
+      "R-ENZYME-NOGPR": 1
+    },
+    "gpr_block": {
+      "matched": 67,
+      "both_identified": 59,
+      "gains_gaspari_only": 8,
+      "regressions_wodke_only": 0
+    },
+    "non_gpr_matched": 31,
+    "non_gpr_gaspari_identified": 0,
+    "gpr_gains_share_of_all_gains": 1.0,
+    "regression_upper_95_exact": {
+      "denominator": "59 Wodke-identified matched pairs",
+      "clopper_pearson_two_sided_95_upper": 0.0606,
+      "one_sided_95_upper": 0.0495
+    },
+    "regression_upper_95_all_matched": {
+      "denominator": "98 matched pairs",
+      "clopper_pearson_two_sided_95_upper": 0.0369
+    }
+  }
+}

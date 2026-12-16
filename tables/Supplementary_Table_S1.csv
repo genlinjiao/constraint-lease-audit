@@ -1,0 +1,6 @@
+threshold,matched_pairs,wodke_identified_in_matched,gaspari_identified_in_matched,wodke_rate_percent,gaspari_rate_percent,delta_percentage_points,both_identified,regressions_wodke_only,gains_gaspari_only,mcnemar_exact_p,regression_upper_ci_95_percent,unmatched_gaspari,unmatched_identified,unmatched_identified_rate_percent
+0.6,107,67,76,62.62,71.03,8.41,67,0,9,0.00391,3.47,382,231,60.47
+0.65,100,61,69,61.0,69.0,8.0,61,0,8,0.00781,3.7,389,238,61.18
+0.7,98,59,67,60.2,68.37,8.16,59,0,8,0.00781,3.77,391,240,61.38
+0.75,98,59,67,60.2,68.37,8.16,59,0,8,0.00781,3.77,391,240,61.38
+0.8,96,57,65,59.38,67.71,8.33,57,0,8,0.00781,3.85,393,242,61.58
