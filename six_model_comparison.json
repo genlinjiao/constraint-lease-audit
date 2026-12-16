@@ -111,14 +111,14 @@
     "non-identified": 0.0,
     "None": 0.6
    },
-   "gap_morphology": "缺口填充+酶名无 GPR 假设（血清适配扩展 +183 反应中 82.5% 为 GPR 锚定）",
+   "gap_morphology": "缺口填充+酶名无 GPR 假设（血清适配扩展 +183 反应）",
    "declaration_strength": "代际扩展（iJW145→iEG158 血清适配）+迭代循环显式"
   }
  ],
  "cross_model_readings": [
   "identified 占比排序（六模型）：Gaspari 62.8% > Karr 58.4% > Wodke 51.0% > ORd 49.6% > E-Cell ≈ BAAIWorm 33.3%——逐条审计四模型高于模型级两模型",
   "one-of-many 占比（拟合与建模构造依赖度）：E-Cell 66.7% > Wodke 49.0% > Gaspari 36.6% > BAAIWorm 33.3% ≈ ORd 32.4% > Karr 23.4%——五模型分布是模型类型的方法学指纹（constraint-based 建模构造占 Wodke 近半，Gaspari 代际扩展降低构造占比）",
-  "代际维度（Gaspari 新增）：同谱系跨代 Wodke 51.0%→Gaspari 62.8% 上升 11.8pp——新增 183 反应中 82.5% 为 GPR 锚定反应，形态计数不是静态属性随模型版本演进",
+  "代际维度（Gaspari 新增）：同谱系跨代 Wodke 51.0%→Gaspari 62.8% 上升 11.8pp——为格式特异注释语义下的注释变化，不能解释为模型质量改善；形态计数不是静态属性，随模型版本演进",
   "余项口径区分保持：Karr non-identified（判定不可辨识）18.2% vs ORd None（未声明）17.9% 语义不同分开读；Wodke 余项 0；Gaspari 余项 3（空名称元数据缺口如实）",
   "审计粒度定律保持：有公开参数表/标准模型文件者走逐条审计（Karr/ORd/Wodke/Gaspari），编译固化者只能模型级（BAAIWorm 环境层）——粒度本身是缝隙形态的函数",
   "模型类型外推保持：uniqueness 三态在 FBA 判定单位（反应/约束/基因关联）上原样可判——类型学跨模型类型与跨代有效"

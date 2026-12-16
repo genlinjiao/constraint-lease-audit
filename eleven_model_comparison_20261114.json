@@ -112,7 +112,7 @@
     "non-identified": 0.0,
     "None": 0.6
    },
-   "gap_morphology": "缺口填充+酶名无 GPR 假设（血清适配扩展 +183 反应中 82.5% 为 GPR 锚定）",
+   "gap_morphology": "缺口填充+酶名无 GPR 假设（血清适配扩展 +183 反应）",
    "declaration_strength": "代际扩展（iJW145→iEG158 血清适配）+迭代循环显式"
   }
  ],
