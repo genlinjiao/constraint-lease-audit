@@ -1,4 +1,4 @@
-﻿ID,ReactionID,Name,GeneAssociation,KEGG,source_type,uniqueness,rule
+ID,ReactionID,Name,GeneAssociation,KEGG,source_type,uniqueness,rule
 WOD-R001,RR00685_meta,D-Glyceraldehyde-3-phosphate:NAD+ oxidoreductase(phosphoryla,MPN430,R01061,own_species-explicit,identified,R-KEGG-GENE
 WOD-R002,_966fc3cb_8dea_475c_be2c_a613a97ac673,SINK: L-Threonine[e],,,fit_set,one-of-many,R-SINKSOURCE
 WOD-R003,_27e207f1_fab5_4b44_a573_e93dd33fdd2e,SINK: L-Leucine[e],,,fit_set,one-of-many,R-SINKSOURCE
@@ -275,7 +275,7 @@ WOD-R273,IR09896_meta,Prolyl-tRNA synthetase,MPN402,R03661,own_species-explicit,
 WOD-R274,_2281cfe4_6878_47fd_ad2d_a0ab32e7db57,ARGt2r (R),,,fit_set,one-of-many,R-TRANSPORT-GAP
 WOD-R275,IR07969_meta,dATP:pyruvate O2-phosphotransferase (R),MPN303,R01138,own_species-explicit,identified,R-KEGG-GENE
 WOD-R276,_272a7da9_c0c6_4f7c_8fec_de949c63a731,SINK: H2O2[e],,,fit_set,one-of-many,R-SINKSOURCE
-WOD-R277,ab8e8a4d_46b2_4e61_9919_197b659efe7b,Thymine t2,,,unattributed,,R-UNSET
+WOD-R277,ab8e8a4d_46b2_4e61_9919_197b659efe7b,Thymine t2,,,fit_set,one-of-many,R-TRANSPORT-GAP
 WOD-R278,IR09894_meta,Aspartyl-tRNA synthetase,MPN046,R05577,own_species-explicit,identified,R-KEGG-GENE
 WOD-R279,_32f128e7_38d1_4401_9864_199ec045a18e,SOURCE: dCytidine[e],,,fit_set,one-of-many,R-SINKSOURCE
 WOD-R280,dadede37_b7db_4b95_81f4_5a8ec87a21ce,L-leucine reversible transport via proton symport (R),,,fit_set,one-of-many,R-TRANSPORT-GAP
