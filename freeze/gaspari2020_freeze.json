@@ -1,0 +1,20 @@
+{
+  "status": "FROZEN_BEFORE_STATISTICS",
+  "provenance_note": "Criteria extracted verbatim from the frozen audit record; distribution statistics are not part of this freeze record.",
+  "freeze_id": "gaspari2020_frozen_criteria_20261114",
+  "frozen_at": "2026-11-14 18:24",
+  "model": "Gaspari et al. 2020 iEG158_mpn — M. pneumoniae 血清无培养基基因组尺度模型（npj Syst Biol Appl, DOI 10.1038/s41540-020-00153-7；BioModels MODEL1912060001，SBML fbc L3V1 470KB）",
+  "criteria": {
+    "frozen_at": "2026-11-14 18:24",
+    "target": "Gaspari et al. 2020 iEG158_mpn — M. pneumoniae 血清无培养基基因组尺度模型（npj Syst Biol Appl, DOI 10.1038/s41540-020-00153-7；BioModels MODEL1912060001，SBML fbc L3V1 470KB）",
+    "rationale": "第六模型扩样：Wodke iJW145 同谱系跨代（2013→2020 血清适配扩展 +183 反应）——形态库先验清单首个应用：新模型按八形态扫描（先验清单的落地测试）",
+    "criteria_note": "判定键与 Wodke 不同（fbc L3V1 无 KEGG 锚/无 notes）——判定键重构为：R_EX_ 边界/GPR 存在性基因组锚定/名称转运标记缺口填充",
+    "predictions": [
+      "P6-1 边界构造再现：FBA 模型均有边界反应（预期 ~96 exchange）——F5 跨实例复现",
+      "P6-2 缺口填充再现：无 GPR 非边界反应=假设性——F4 跨实例复现",
+      "P6-3 代际扩展形态：iEG158 vs iJW145 新增 183 反应以血清适配（胆固醇获取等）与缺口填充主导——同谱系跨代形态计数演化可测"
+    ],
+    "形态库先验清单应用": "拿到新模型按八形态扫描（ch06 形态库段\"先验清单\"用途的首个落地）"
+  },
+  "source_record": "docs/闭合定理审计附件_Gaspari2020参数冻结约束清单_20261114.json#frozen_criteria"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "FROZEN_BEFORE_STATISTICS",
+  "provenance_note": "Criteria extracted verbatim from the frozen audit record; distribution statistics are not part of this freeze record.",
+  "freeze_id": "karr2012_frozen_keys_20261113",
+  "frozen_at": "2026-11-13",
+  "model": "Karr et al. 2012 whole-cell model parameter table (Data S3, 154 named parameters)",
+  "principle": "判据先于分布——机械规则冻结后才执行映射；规则从 Karr CSV 现有列推导，零新增判读",
+  "uniqueness_semantics": {
+    "identified": "有实验测量约束锚定唯一值（引文/注释显式或互证；跨物种的租约缺陷已由 source_type 表达，uniqueness 只测值的唯一性）",
+    "one-of-many": "拟合/优化/建模选择产生的解空间一个解（BAAIWorm Par14 \"one of the possible solutions\" 同语义）",
+    "non-identified": "来源不明或不可审计",
+    "null": "未声明（缺口可见）"
+  },
+  "rules": [
+    {
+      "id": "R1",
+      "rule": "species_attribution 前缀 'fit/set' → one-of-many",
+      "rationale": "拟合=解空间选择，拟合有效≠参数唯一可辨识"
+    },
+    {
+      "id": "R2",
+      "rule": "species_attribution 后缀 '-explicit' 或 '-inferred' → identified",
+      "rationale": "实验测量显式声明或文档互证锚定唯一值"
+    },
+    {
+      "id": "R3",
+      "rule": "species_attribution 'literature-unattributed' 且 comments 含 'PUB_' → identified",
+      "rationale": "引文测量锚定唯一值；物种未声明已由 source_type=unattributed 表达"
+    },
+    {
+      "id": "R4",
+      "rule": "species_attribution 'literature-unattributed' 且 comments 无锚 → non-identified",
+      "rationale": "来源不明（无引文锚即无约束来源）"
+    },
+    {
+      "id": "R5",
+      "rule": "不匹配以上 → None（未声明）",
+      "rationale": "保守兜底，缺口可见"
+    }
+  ],
+  "source_record": "docs/闭合定理审计附件_三模型uniqueness打标_20261113.json#criteria_frozen"
+}

@@ -1,0 +1,38 @@
+{
+  "status": "FROZEN_BEFORE_STATISTICS",
+  "provenance_note": "Criteria extracted verbatim from the frozen audit record; distribution statistics are not part of this freeze record.",
+  "freeze_id": "ord2011_frozen_criteria_20261114",
+  "frozen_at": "2026-11-14 00:28",
+  "model": "O'Hara-Rudy 2011 (ORd) 人未病变心室肌细胞动作电位模型 — PLoS Comput Biol, DOI 10.1371/journal.pcbi.1002061, PMC3102752",
+  "criteria": {
+    "frozen_at": "2026-11-14 00:28",
+    "target": "O'Hara-Rudy 2011 (ORd) 人未病变心室肌细胞动作电位模型 — PLoS Comput Biol, DOI 10.1371/journal.pcbi.1002061, PMC3102752",
+    "rationale": "第四模型扩样：与 BAAIWorm 电导参数结构同构（离子通道动力学）、跨物种参数拼贴候选重灾区（摘要自承 \"non-human myocytes...Differences between species affect results\"）、PLoS OA 全文可审计",
+    "sampling": "正文 12 电流逐节来源声明段抽样（INa/INaL/Ito/ICaL/IKr/IKs/IK1/ICaNa/ICaK/INaCa/INaK/Ca cycling 相关）——XML 无参数表（tables=0 已核实），判定原材料=逐电流节落的实验来源+拟合声明句",
+    "source_type_criteria": [
+      "own_species-explicit: 明示 undiseased human 实测（Virág/Varró 匈牙利实验室系）",
+      "cross_species-explicit: 明示他物种实测（rabbit/guinea pig/canine 等）",
+      "fit_set: digitized trace fitting / fit to match（数字化轨迹拟合或匹配性调整）",
+      "unattributed: 无来源声明"
+    ],
+    "uniqueness_criteria": [
+      "identified: 实验测量值直接锚定（引用文献测量值，含跨物种——物种缺陷由 source_type 表达，uniqueness 只测值唯一性）",
+      "one-of-many: 数字化轨迹拟合/匹配性调整产物（拟合有效≠唯一解——BAAIWorm Par14 同语义）",
+      "non-identified: 来源不明或直接借用其它模型的参数值",
+      "None: 未声明（缺口可见）"
+    ],
+    "typology_predictions": [
+      "P1 声明强度与缝隙形态负相关外推：ORd 声明具体（逐电流来源段）→缝隙可测量（物种错配+拟合解空间可逐条判定）",
+      "P2 uniqueness 与 source_type 正交性复现：跨物种测量=identified（值唯一）/跨物种拟合=one-of-many（两轴独立组合）",
+      "P3 证伪判据：若出现\"物种轴与可辨识轴强绑定\"（如所有 cross_species 都是 one-of-many 无一 identified）则正交性主张不成立"
+    ],
+    "note": "判据与三模型同模板（Karr CSV R1-R5 同构+uniqueness 三态 v1.4）；冻结先于分布统计"
+  },
+  "source_extraction_note": "ORd 系 CiPA 变体 C 移植（92tsumoto/OHara-Rudy-2011 GitHub，val_constants.c + currents.c）——版本语义如实标注：非 2011 原始 MATLAB（Rudy Lab 原始 zip 不可达/S1 PDF 图片型无文本层/PMR CellML 未命中），CiPA 变体与 2011 共享电流结构与大部分参数，差异段（Gna_late/CaMK 修饰）如实隔离",
+  "rule_versions": [
+    "v1: R-HUMAN 电流前缀命中即 own_species×identified——与已冻结电流级判定矛盾（inak 41 条）",
+    "v2: 分层一致性修正——逐参数级必须与电流级判定一致（INaK fit_set×one-of-many 正文无直测声明/Ca cycling fit_set×one-of-many 构造-验证/背景电流 unattributed 如实）",
+    "v3: 物理常数集合匹配 bug 修正（var.zna 形式未命中裸名集合）"
+  ],
+  "source_record": "docs/闭合定理审计附件_ORd2011参数冻结约束清单_20261113.json#frozen_criteria"
+}

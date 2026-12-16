@@ -1,0 +1,31 @@
+{
+  "status": "FROZEN_BEFORE_STATISTICS",
+  "provenance_note": "Criteria extracted verbatim from the frozen audit record; distribution statistics are not part of this freeze record.",
+  "freeze_id": "ecell1999_frozen_keys_20261113",
+  "frozen_at": "2026-11-13",
+  "model": "E-CELL 1999 hypothetical cell (3 model-level entries)",
+  "uniqueness_semantics": {
+    "identified": "有实验测量约束锚定唯一值（引文/注释显式或互证；跨物种的租约缺陷已由 source_type 表达，uniqueness 只测值的唯一性）",
+    "one-of-many": "拟合/优化/建模选择产生的解空间一个解（BAAIWorm Par14 \"one of the possible solutions\" 同语义）",
+    "non-identified": "来源不明或不可审计",
+    "null": "未声明（缺口可见）"
+  },
+  "judgement_entries": [
+    {
+      "entry": "ecell:model_genes_120",
+      "uniqueness": "identified",
+      "basis": "M. genitalium 基因组注释锚定（Fraser 1995 TIGR 测序）"
+    },
+    {
+      "entry": "ecell:fillin_genes_7",
+      "uniqueness": "one-of-many",
+      "basis": "建模者功能补位=假设选择"
+    },
+    {
+      "entry": "ecell:kinetic_params",
+      "uniqueness": "one-of-many",
+      "basis": "建模者估计主导（正文自认 \"by estimations\"）"
+    }
+  ],
+  "source_record": "docs/闭合定理审计附件_三模型uniqueness打标_20261113.json#criteria_frozen+ecell_1999"
+}

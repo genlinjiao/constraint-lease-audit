@@ -1,0 +1,31 @@
+{
+  "status": "FROZEN_BEFORE_STATISTICS",
+  "provenance_note": "Criteria extracted verbatim from the frozen audit record; distribution statistics are not part of this freeze record.",
+  "freeze_id": "baaiworm2024_frozen_keys_20261113",
+  "frozen_at": "2026-11-13",
+  "model": "BAAIWorm 2024 C. elegans model (3 layer-level entries)",
+  "uniqueness_semantics": {
+    "identified": "有实验测量约束锚定唯一值（引文/注释显式或互证；跨物种的租约缺陷已由 source_type 表达，uniqueness 只测值的唯一性）",
+    "one-of-many": "拟合/优化/建模选择产生的解空间一个解（BAAIWorm Par14 \"one of the possible solutions\" 同语义）",
+    "non-identified": "来源不明或不可审计",
+    "null": "未声明（缺口可见）"
+  },
+  "judgement_entries": [
+    {
+      "entry": "baaiworm:structure_layer",
+      "uniqueness": "identified",
+      "basis": "连接组/形态实验真实（§9.13.6 第三条结构层）"
+    },
+    {
+      "entry": "baaiworm:conductance_layer",
+      "uniqueness": "one-of-many",
+      "basis": "正文自承全部电导经 optimization tuned；Par14 自承 one of the possible solutions"
+    },
+    {
+      "entry": "baaiworm:environment_layer",
+      "uniqueness": "non-identified",
+      "basis": "编译二进制固化不可审计（§9.13.5）=不可辨识"
+    }
+  ],
+  "source_record": "docs/闭合定理审计附件_三模型uniqueness打标_20261113.json#criteria_frozen+baaiworm_2024"
+}

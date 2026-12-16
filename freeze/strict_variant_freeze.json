@@ -1,0 +1,36 @@
+{
+  "freeze_id": "strict_and_pointer_free_policy_spec",
+  "record_type": "sensitivity policy specification accompanying frozen base criteria",
+  "provenance_note": "Policy definitions used for the sensitivity variants; base model criteria were frozen on 2026-11-13/14. This policy record documents the evidence-class rules and demotion logic; it is an alternative-policy definition, not a claim of an externally validated optimal key.",
+  "evidence_classes": {
+    "in_file_structured_annotation": {
+      "example": "Gaspari fbc:geneProductAssociation",
+      "base": "accepted",
+      "strict": "accepted",
+      "pointer_free": "accepted"
+    },
+    "in_file_textual_anchor": {
+      "example": "Wodke gene name",
+      "base": "accepted",
+      "strict": "accepted only when paired with an external database identifier and an in-file entity",
+      "pointer_free": "accepted"
+    },
+    "external_resource_pointer": {
+      "example": "KEGG ID; literature citation token",
+      "base": "accepted",
+      "strict": "KEGG ID accepted when paired with in-file entity; bare citation demoted",
+      "pointer_free": "rejected; entry retained only on an in-file anchor"
+    },
+    "paper_documented_statement": {
+      "example": "ORd own-species statements, bath conditions, geometry, physical constants",
+      "base": "accepted",
+      "strict": "accepted",
+      "pointer_free": "accepted"
+    }
+  },
+  "strict_demotions": [
+    "Karr literature-unattributed-with-citation-anchor entries (63)",
+    "Wodke gene-name-only entries (R-GENE-ONLY, 10)"
+  ],
+  "pointer_free_outcome": "external-resource pointers rejected; Wodke/Gaspari/ORd retained on in-file or paper-documented anchors; Karr drops to 27/154"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "FROZEN_BEFORE_STATISTICS",
+  "provenance_note": "Criteria extracted verbatim from the frozen audit record; distribution statistics are not part of this freeze record.",
+  "freeze_id": "wodke2013_frozen_criteria_20261114",
+  "frozen_at": "2026-11-14 04:01",
+  "model": "Wodke et al. 2013 iJW145 — M. pneumoniae 能量代谢基因组尺度约束模型（Mol Syst Biol, DOI 10.1038/msb.2013.6, PMC3658275 OA）",
+  "criteria": {
+    "frozen_at": "2026-11-14 04:01",
+    "target": "Wodke et al. 2013 iJW145 — M. pneumoniae 能量代谢基因组尺度约束模型（Mol Syst Biol, DOI 10.1038/msb.2013.6, PMC3658275 OA）",
+    "rationale": "第五模型扩样：与 Karr 同谱系跨物种（M. genitalium→M. pneumoniae 同属最小基因组支原体）+ 模型类型扩展（全细胞动力学→constraint-based FBA）——类型学两个新维度的外推测试；MSB OA 全文+表格在 XML 内（与 ORd 表格缺失不同）",
+    "audit_unit_note": "constraint-based 模型的判定单位=反应/约束/基因关联（非动力学常数）——uniqueness 三态枚举原样适用，判定单位变化本身是类型学\"模型类型维度\"的测试",
+    "uniqueness_criteria": "与四模型同模板（identified 实验锚定唯一/one-of-many 拟合或建模决策产物/non-identified 不可辨识/None 未声明）",
+    "predictions": [
+      "P5-1 同谱系跨物种：Karr（genitalium）与 Wodke（pneumoniae）声明强度均高——缝隙可测量，缝隙形态可比",
+      "P5-2 模型类型外推：FBA 模型的 uniqueness 判定在反应/约束单位上原样可判——三态枚举跨模型类型有效",
+      "P5-3 缺口填充形态：constraint-based 模型的特征缝隙=缺口填充反应与拟合约束（\"Missing transport reactions were added\"）"
+    ]
+  },
+  "source_extraction_note": "BioModels MODEL1301290000 官方 SBML（828KB，306 reaction 与正文声明精确一致）——数据源链：PMC bin 直链被 PoW 防护拦截/NCBI OA 包路径 404/Nature 静态 403 三路受阻后转 BioModels 通道",
+  "rule_versions": [
+    "v1: 三键判据（SINKSOURCE/KEGG+GENE/KEGG only/GENE only/UNSET）——R-UNSET 72 条",
+    "v2: 转运缺口修正（正文 missing transport added 声明的逐反应落位）——UNSET 18",
+    "v3: 转运缩写与生物质机制——UNSET 24（\\b 边界正则失配）",
+    "v4: 转运器命名规律（氨基酸三字母缩写+t2?r? 后缀 AA_RE）——UNSET 1",
+    "v5: Thymine t2 同构收尾——UNSET 归零，306 全覆盖"
+  ],
+  "source_record": "docs/闭合定理审计附件_Wodke2013参数冻结约束清单_20261113.json#frozen_criteria"
+}
